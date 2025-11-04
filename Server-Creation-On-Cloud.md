@@ -23,7 +23,8 @@ Step 3: How to establish SSH connection Using PuTTy
 - Execute the SSH command: In the Terminal window, type the command and press Enter:
 -Enter your password
 
-**Putty software interface: 
+*Putty software interface: 
+
 <img width="589" height="532" alt="-" src="https://github.com/user-attachments/assets/437ecaf9-da8e-4715-a6f1-dd8bbeeb4106" />
 
 Step 4-
