@@ -14,7 +14,9 @@ Ans; grep -r "oracle" ~
 <img width="357" height="94" alt="Screenshot 2025-11-12 at 8 23 33 PM" src="https://github.com/user-attachments/assets/8a8e4a2f-590e-4c46-bbdc-2ac983f7f7be" />
 
 5. Find lines in /etc/passwd that do not contain the word nologin.
-Ans: 
+Ans: grep -i nalogin /etc/passwd
+
+<img width="553" height="324" alt="Screenshot 2025-11-15 at 11 52 51 AM" src="https://github.com/user-attachments/assets/8a929113-9901-441e-bf36-5eb01dd6ae9b" />
 
 6. Show all the processes currently running on your system.
 Ans: ps aux
