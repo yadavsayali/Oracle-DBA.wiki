@@ -55,4 +55,23 @@ me)+1, ' '), last_name) "Full Name", salary, round(salary , 0) from employees;
 us
 
 16. Display the employee name, commission_pct, and the total pay
- 
+Ans: 
+<img width="582" height="370" alt="Screenshot 2025-11-28 at 12 47 11 PM" src="https://github.com/user-attachments/assets/e68e5eb9-cd65-499e-8c6b-e34bb8668754" />
+
+17. Display the employee name and their hire date in the format
+<img width="567" height="271" alt="Screenshot 2025-11-28 at 12 53 27 PM" src="https://github.com/user-attachments/assets/31f5ee3b-18a9-4700-b8b2-c1f921ed3563" />
+ DD-MON-YYYY
+
+18.Display the employee name, hire_date, and next Monday afte
+<img width="580" height="365" alt="Screenshot 2025-11-28 at 1 09 38 PM" src="https://github.com/user-attachments/assets/ae03b258-057d-464c-8b37-1d2632047afe" />
+r hire_date
+
+19.Display the employee name, hire_date, and last day of the hire month
+: 
+<img width="569" height="360" alt="Screenshot 2025-11-28 at 1 16 25 PM" src="https://github.com/user-attachments/assets/01740a39-3be6-4df9-89ac-e95fc86ceffd" />
+
+20. Display the employee name and the number of months worked till today
+<img width="569" height="305" alt="Screenshot 2025-11-28 at 1 55 49 PM" src="https://github.com/user-attachments/assets/1ef77d23-1b7b-4887-8dea-fc901cbc1204" />
+
+21.Display the employee name and the hire year
+
