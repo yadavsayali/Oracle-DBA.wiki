@@ -26,3 +26,9 @@ Ans: SQL> desc v$parameter;
 
 5. How to change specific parameters with Scope=both/spfile/memory?
 Ans: 
+
+Temp and Undo tablespace -
+
+1. create tablespace sha_tb01
+Ans - 
+![iScreen Shoter - VirtualBox VM - 260311163950](https://github.com/user-attachments/assets/f6560941-2753-460e-99bf-5087ba08206b)
