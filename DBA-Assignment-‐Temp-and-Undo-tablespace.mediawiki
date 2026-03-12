@@ -35,3 +35,43 @@ Now, let us check datafile size for each tablespace
 
 7.How to Drop non default datafile?
 Ans
+
+* _**TEMP TABLESPACE:**_
+
+1. Create temp datafile sha_tmp with 200M size?
+Ans: 
+![5](https://github.com/user-attachments/assets/52bc8871-9177-47a9-a542-5eacb4c77c0b)
+
+2.Check number of temp datafiles with size?
+Ans: 
+![7](https://github.com/user-attachments/assets/e08af536-3e28-47d6-9625-1540ee06ce6b)
+
+3.Command to check temp tablespace Utilization (%free, %used)?
+Ans: For this, we can use another view where we can get these details i.e “dba_temp_free_space”
+![9](https://github.com/user-attachments/assets/648b416e-a2b6-4054-81ef-fe55112a15c0)
+
+4. How to Drop temp (Default) datafile?
+Ans :
+
+UNDO TABLESPACE:
+
+1.How to add undo datafile with size 1GB?
+Ans: 
+![10](https://github.com/user-attachments/assets/d74da946-ec9f-48b6-bc81-2e405f5a076d)
+
+2.How to check undo retention parameter at Database level?
+Ans: 
+![11](https://github.com/user-attachments/assets/e8a0185f-bbdb-4eb5-b239-3d44677cbb83)
+
+3.How to increase undo retention policy for 1 day?
+Ans: We can increase the retention policy for 1 day.
+1 day = 24 x 60 x 60 = 86400 seconds
+![12](https://github.com/user-attachments/assets/178bdcb8-f066-49a8-bbbb-43a2894897ea)
+To verify,
+![13](https://github.com/user-attachments/assets/3bedd429-507d-4394-afb6-143af1e532d4)
+
+4. Commands to check undo tablespace utilization?
+Ans :
+
+5.How to Drop undo datafile?
+Ans: 
