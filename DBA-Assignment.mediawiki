@@ -104,3 +104,6 @@ Ans :
 
 5.How to Drop undo datafile?
 Ans: 
+
+
+
