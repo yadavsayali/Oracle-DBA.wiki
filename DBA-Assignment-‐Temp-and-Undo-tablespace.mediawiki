@@ -6,6 +6,8 @@ Ans -
 
 2. Create a datafile named as sha01.dbf in ‘/opt/stage/sha01.dbf’ with size 2GB?
 Ans:
+<img width="1464" height="1072" alt="image" src="https://github.com/user-attachments/assets/3356b7e9-2d55-4d03-aa2b-6e504a6883b3" />
+
 
 3. How to resize datafile shadb01 to 4G?
 Ans: 
