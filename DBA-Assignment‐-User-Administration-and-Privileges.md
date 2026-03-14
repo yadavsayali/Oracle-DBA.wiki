@@ -77,5 +77,40 @@ grant create tablespace to shausr1 with admin option;
 
 <img width="1212" height="519" alt="image" src="https://github.com/user-attachments/assets/64c62e57-2632-4a85-bfc4-dd52d3f87031" />
 
+3. How to check which user had admin privs?
+
+Ans: select grantee, privilege from dba_sys_privs where admin_option='YES';
+
+<img width="2880" height="935" alt="image" src="https://github.com/user-attachments/assets/391ce7f2-983f-44bd-8b96-bad05f594553" />
+
+4. Grant object privs (Select, Insert) to user SHAUSR to access and insert HR.Employees table.
+
+Ans: grant select, insert on hr.employees to shausr;
+
+<img width="1094" height="210" alt="image" src="https://github.com/user-attachments/assets/1e15076f-5b2e-4ee4-892a-c9ae5df34739" />
+
+5. Grant object privs (Select, Update) to user SHAUSR1 to access and append HR.Employees tables with Grant option.
+
+Ans: grant select, update on hr.employees to shausr1 with grant option;
+
+<img width="1312" height="225" alt="image" src="https://github.com/user-attachments/assets/cf5066e4-9e08-4bbe-85b9-17c69b8a83d5" />
+
+6. Create a read user "SHA_READ" and grant Select privs to access all HR schemas database objects. (with script
+
+Ans:
+
+7.Revoke system privs (Create Session, Create Tablespace) from user SHAUSR.
+
+Ans: revoke create session, create tablespace from shausr;
+
+<img width="1086" height="279" alt="image" src="https://github.com/user-attachments/assets/91ec761b-02aa-4da3-84b8-5e238c640457" />
+
+8.Revoke object privs (Select, Insert) from user SHAUSR to restrict access HR.Employees tables.
+
+Ans: revoke select, insert on hr.employees from shausr;
+
+<img width="1028" height="272" alt="image" src="https://github.com/user-attachments/assets/bf84b093-ec08-4d12-b7eb-1cc4ebab4246" />
+
+
 
 
