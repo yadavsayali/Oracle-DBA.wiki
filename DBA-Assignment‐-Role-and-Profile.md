@@ -60,4 +60,13 @@ SESSIONS_PER_USER 4
 IDLE_TIME 30
 FAILED_LOGIN_ATTEMPTS 3;
 
+3. Create a profile with password limits: PASSWORD GRACE TIME 10.
+
+Ans: create profile sha_gt limit
+PASSWORD_GRACE_TIME 10;
+
+<img width="1048" height="218" alt="image" src="https://github.com/user-attachments/assets/fc679877-1622-4a1d-9235-2bfefee11236" />
+<img width="1048" height="218" alt="image" src="https://github.com/user-attachments/assets/fc679877-1622-4a1d-9235-2bfefee11236" />
+
+
 
