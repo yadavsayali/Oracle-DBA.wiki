@@ -66,7 +66,19 @@ Ans: create profile sha_gt limit
 PASSWORD_GRACE_TIME 10;
 
 <img width="1048" height="218" alt="image" src="https://github.com/user-attachments/assets/fc679877-1622-4a1d-9235-2bfefee11236" />
-<img width="1048" height="218" alt="image" src="https://github.com/user-attachments/assets/fc679877-1622-4a1d-9235-2bfefee11236" />
+
+4. Create a profile with resource limits: SESSIONS PER USER UNLIMITED.
+
+Ans: create profile sha_spu limit
+SESSIONS_PER_USER unlimited;
+
+<img width="1148" height="220" alt="image" src="https://github.com/user-attachments/assets/b940df97-f977-4e95-8d70-25ce5183928c" />
+
+5. How to assign a profile SHA_PR to user SHAUSR.
+
+Ans: alter user shausr profile sha_pr;
+
+
 
 
 
