@@ -56,9 +56,14 @@ where profile = 'DEFAULT';
 2. How to create profile SHA_PR?
 
 Ans: create profile sha_pr limit
-SESSIONS_PER_USER 4
+SESSIONS_PER_USER 3
 IDLE_TIME 30
-FAILED_LOGIN_ATTEMPTS 3;
+FAILED_LOGIN_ATTEMPTS 3
+;
+
+<img width="869" height="375" alt="image" src="https://github.com/user-attachments/assets/88725a31-1316-4285-9ea9-8361f8deca02" />
+
+
 
 3. Create a profile with password limits: PASSWORD GRACE TIME 10.
 
@@ -77,6 +82,9 @@ SESSIONS_PER_USER unlimited;
 5. How to assign a profile SHA_PR to user SHAUSR.
 
 Ans: alter user shausr profile sha_pr;
+
+<img width="804" height="195" alt="image" src="https://github.com/user-attachments/assets/f920be34-9c53-456d-a482-976993b3e4df" />
+
 
 
 
