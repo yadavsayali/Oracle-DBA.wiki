@@ -61,12 +61,12 @@ grep is a command that is used to search a word.
 12. Copy, Paste, Cut, Rename, Move
 
 a. to copy a file command is: cp
+
 b. to cut a file command is: mv
+
 c. to rename a file command is: mv
 
-12. a) Delete a file:
-
-rm f001
+12. a) Delete a file: rm f001
 
 13. 2. Pipes (|) & Output Redirection
 What is a pipe?
