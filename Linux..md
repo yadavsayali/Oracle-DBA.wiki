@@ -1,7 +1,9 @@
 *.  What exactly is a cloud server and how it works?
+
 Cloud is nothing but a rented server. Think of the cloud as a super-powerful computer that you don’t physically own, but can access anytime over the internet. Lets says, when you upload your photos to Google Drive, those photos are stored on Google’s rented servers in a data center. You access them using your internet connection. So basically, Cloud = Remote servers you rent and access via internet.
 
 *. What is Data Center?
+
 Imagine a huge building filled with powerful computers (called servers) that are always running, kept cool, and connected to the internet 24/7. These buildings are called data centers.
 
 **** Linux commands ****
