@@ -80,18 +80,25 @@ ls -l | cat > fl0010
 Purpose: Output of ls -l is redirected to a file named fl0010
 
 14. 3. File and Directory Permissions
+
 Linux permissions are shown as: rwx rwx rwx
 
 Each set is for:
 
 Owner
+
 Owner's group user
+
 Public
+
 Permission values:
 
 r (read): 4
+
 w (write): 2
+
 x (execute): 1
+
 For changing permissions the command is: chmod
 
 a. File examples
@@ -99,12 +106,15 @@ a. File examples
 file_name is fl0010
 
 Scenario 1: Owner can→ rwx(4+2+1=7), Group user can→ rw(4+2=6), Public can→ rx(4+1=5)
+
 Command: chmod 765 fl0010
 
 Scenario 2: Only Owner can read and write
+
 Command: chmod 600 fl0010
 
 Scenario 3: Only Owner can write
+
 Command: chmod 200 fl0010
 
 
