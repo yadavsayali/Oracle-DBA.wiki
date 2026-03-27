@@ -128,11 +128,11 @@ Checkpoint position
 
 RBA (Redo Byte Address)
 
-Database Startup Stages
+*** Database Startup Stages ***
 
 When a DBA starts the database, it happens in 3 stages:
 
-NOMOUNT →
+1. NOMOUNT →
 
 Reads spfile
 
@@ -142,7 +142,7 @@ Command: STARTUP NOMOUNT;
 
 Check running processes using: ps -ef | grep prod
 
-MOUNT →
+2. MOUNT →
 
 Reads Control File
 
@@ -150,7 +150,7 @@ Command: ALTER DATABASE MOUNT;
 
 Output: Database altered (means control file read successfully)
 
-OPEN →
+3. OPEN →
 
 Reads Datafiles
 
