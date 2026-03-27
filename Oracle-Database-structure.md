@@ -14,7 +14,7 @@
 4. Statement goes into Redo Buffer Cache (to record changes in case of crash).
 
 
-Important Memory Areas
+* Important Memory Areas
 
 PGA (Program Global Area) → Private memory for each server process.
 
@@ -26,7 +26,7 @@ Database Buffer Cache → Holds copies of data blocks.
 
 Redo Buffer → Stores change records before writing to log files.
 
-_**Understanding Connection, Logs, Buffer Cache & Startup**_
+**Understanding Connection, Logs, Buffer Cache & Startup**_
 
 How connection is established
 
@@ -54,7 +54,7 @@ Once the connection is approved, the listener hands control to the Server Proces
 
 SQL>
 
-Redo buffer cache | LGWr | RedoLog file
+* Redo buffer cache | LGWr | RedoLog file
 
 Redo logs record all database changes. Store all committed transactions for recovery purposes. There are multiple groups:
 
@@ -64,7 +64,7 @@ Group 2 (G2)
 
 Group 3 (G3)
 
-When does LGWR write to redo log files?
+: When does LGWR write to redo log files?
 
 When user commits
 
@@ -78,7 +78,7 @@ Before DBWn writes data to disk
 
 After Group 1 is full, writing shifts to Group 2 — this is called a Log Switch. When one redo log file group becomes full, LGWR switches to the next group automatically.
 
-Data Buffer Cache | DBWn | Datafile
+: Data Buffer Cache | DBWn | Datafile
 
 a. Data Block Read into Memory
 
@@ -90,9 +90,9 @@ d. DBWR Writes to Disk (Later)
 
 The Database Writer Process (DBWR) is responsible for writing these modified (dirty) blocks from Data Buffer Cache to the Data Files on disk. It doesn’t do this immediately — only during certain events like:
 
-A Checkpoint occurs
+* A Checkpoint occurs
 
-Tablespace goes offline or becomes read-only
+Table-space goes offline or becomes read-only
 
 Database shutdown
 
@@ -102,19 +102,19 @@ So the actual disk gets updated later, not instantly.
 
 Checkpoint Process (CKPT)
 
-CKPT’s responsibility:
+* CKPT’s responsibility:
 
 Update Control File and Datafile headers with the latest checkpoint info.
 
-Types of Checkpoints:
+### Types of Checkpoints:
 
-Full Checkpoint → happens during shutdown or manually using
+1. Full Checkpoint → happens during shutdown or manually using
 
 ALTER SYSTEM CHECKPOINT;
 
 (updates both Control File and Datafile headers)
 
-Incremental Checkpoint → happens automatically every 3 seconds
+2. Incremental Checkpoint → happens automatically every 3 seconds
 
 (updates only Control File)
 
