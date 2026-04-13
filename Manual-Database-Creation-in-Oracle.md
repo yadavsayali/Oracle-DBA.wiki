@@ -21,10 +21,40 @@ Paste the content of init.ora into this file and modify the following:
 
 Modify parameters:
 
-<img width="1461" height="331" alt="image" src="https://github.com/user-attachments/assets/115bbe59-3de1-4908-9744-c946d2b45be4" />
+modify <oracle_base> to /u01/app/oracle
+
+*.db_name='sayali'
+*.db_domain='sayali'
+*.db_recovery_file_dest_size=4G
+*.db_recovery_file_dest='/u01/app/oracle/fast_recovery_area'
+*.compatible='19.0.0'
 
 Modify controlfiles:
 
-<img width="1297" height="164" alt="image" src="https://github.com/user-attachments/assets/7b545ff3-2b76-4742-8c5c-ddbc51795ad0" />
+*.control_files=('/u01/app/oracle/oradata/SAYALI/control01.ctl',
+                 '/u01/app/oracle/fast_recovery_area/SAYALI/control02.ctl')
 
 Save the file: :wq!
+
+4. Verify your new init file
+
+cat initsayali.ora
+
+<img width="1663" height="411" alt="image" src="https://github.com/user-attachments/assets/23129b9f-e2d7-45f4-9791-e07861bbaaf6" />
+
+5. Create required directory structure
+
+mkdir -p /u01/app/oracle/admin/orcl/adump
+mkdir -p /u01/app/oracle/oradata/SAYALI
+mkdir -p /u01/app/oracle/fast_recovery_area/SAYALI
+
+6. Add new SID in /etc/oratab
+
+vi /etc/oratab
+
+Add this line at the bottom:
+
+sayali:/u01/app/oracle/product/19.0.0/dbhome_1:N
+
+Save & exit: esc & :wq!
+
