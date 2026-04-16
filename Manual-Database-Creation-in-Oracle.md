@@ -45,7 +45,9 @@ cat initsayali.ora
 5. Create required directory structure
 
 mkdir -p /u01/app/oracle/admin/orcl/adump
+
 mkdir -p /u01/app/oracle/oradata/SAYALI
+
 mkdir -p /u01/app/oracle/fast_recovery_area/SAYALI
 
 6. Add new SID in /etc/oratab
@@ -57,4 +59,20 @@ Add this line at the bottom:
 sayali:/u01/app/oracle/product/19.0.0/dbhome_1:N
 
 Save & exit: esc & :wq!
+
+7. Set environment for new database
+
+<img width="1021" height="172" alt="image" src="https://github.com/user-attachments/assets/58413e6a-860c-454c-9285-9a189f340032" />
+
+8. Connect to SQLPlus
+
+sqlplus / as sysdba
+
+9.Start up in NOMOUNT stage
+
+10. Prepare the CREATE DATABASE script
+
+Open second terminal → go to same DBS directory:
+
+cd /u01/app/oracle/product/19.0.0/dbhome_1/dbs
 
