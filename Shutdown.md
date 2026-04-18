@@ -53,6 +53,17 @@ open the terminal 2
 
 <img width="781" height="47" alt="image" src="https://github.com/user-attachments/assets/14dda1d6-5306-4cee-ada3-28514c011ac9" />
 
+IN shut down transactional we do not need to close the terminal, we just run commit command on update terminal
+
+after that shutdown transactional easily perform in terminal 1
+
+same as it is in shutdown immediate process. if we run shutdown, then we should not connect again new terminal
+
+<img width="1853" height="1262" alt="image" src="https://github.com/user-attachments/assets/0d93ccdd-fe55-49cb-85c0-c4321a41a871" />
+
+<img width="1741" height="1249" alt="image" src="https://github.com/user-attachments/assets/d64d64ce-8367-4916-a3e7-3af684431d5f" />
+
+
 
 
 
