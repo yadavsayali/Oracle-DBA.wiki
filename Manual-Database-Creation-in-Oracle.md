@@ -36,6 +36,9 @@ Modify controlfiles:
 *.control_files=('/u01/app/oracle/oradata/SAYALI/control01.ctl',
                  '/u01/app/oracle/fast_recovery_area/SAYALI/control02.ctl')
 
+<img width="2528" height="1495" alt="image" src="https://github.com/user-attachments/assets/335ce295-7a9c-4678-9961-74ca318d4a80" />
+
+
 Save the file: :wq!
 
 4. Verify your new init file
