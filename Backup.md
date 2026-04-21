@@ -26,4 +26,24 @@
 
 7. To take user tablespace backup will type - backup tablespace tablespace name
 
+<img width="2880" height="751" alt="image" src="https://github.com/user-attachments/assets/610dd393-8d56-4e3a-ab8e-193d85435e7f" />
+
+8. To take backup of datafile 
+
+<img width="2879" height="763" alt="image" src="https://github.com/user-attachments/assets/c9bbabfc-7649-400e-8d60-b664fc714f7b" />
+
+9. To take spfile backup just simply need to type backup spfile;
+
+10. To take Control file  backup just simply need to type backup current controlfile;
+
+<img width="2880" height="775" alt="image" src="https://github.com/user-attachments/assets/e53e9365-7ebc-4ed0-a14c-5360f7165822" />
+
+11. How to take level 0 backup
+
+<img width="2878" height="888" alt="image" src="https://github.com/user-attachments/assets/ffedfbaf-f1d6-4914-ae5c-ff3e9b6f021c" />
+
+12. 
+
+
+
 
