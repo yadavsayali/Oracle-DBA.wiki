@@ -36,7 +36,8 @@ Modify controlfiles:
 *.control_files=('/u01/app/oracle/oradata/SAYALI/control01.ctl',
                  '/u01/app/oracle/fast_recovery_area/SAYALI/control02.ctl')
 
-<img width="2528" height="1495" alt="image" src="https://github.com/user-attachments/assets/335ce295-7a9c-4678-9961-74ca318d4a80" />
+<img width="2434" height="740" alt="image" src="https://github.com/user-attachments/assets/435225c5-048c-4732-ae13-4886010203e9" />
+
 
 
 Save the file: :wq!
@@ -55,29 +56,60 @@ mkdir -p /u01/app/oracle/oradata/SAYALI
 
 mkdir -p /u01/app/oracle/fast_recovery_area/SAYALI
 
-6. Add new SID in /etc/oratab
+<img width="2816" height="125" alt="image" src="https://github.com/user-attachments/assets/622a4c76-d825-4c8b-9b26-4e217fa7fdcc" />
 
-vi /etc/oratab
 
-Add this line at the bottom:
+6. Set environment for new database
 
-sayali:/u01/app/oracle/product/19.0.0/dbhome_1:N
+<img width="1481" height="540" alt="image" src="https://github.com/user-attachments/assets/4c84b810-1196-4ecf-8ec0-4b53b13e12f7" />
 
-Save & exit: esc & :wq!
-
-7. Set environment for new database
-
-<img width="1021" height="172" alt="image" src="https://github.com/user-attachments/assets/58413e6a-860c-454c-9285-9a189f340032" />
-
-8. Connect to SQLPlus
-
-sqlplus / as sysdba
 
 9.Start up in NOMOUNT stage
+
+<img width="955" height="472" alt="image" src="https://github.com/user-attachments/assets/f88eb6d4-4218-4161-abed-25c1988d4e83" />
+
 
 10. Prepare the CREATE DATABASE script
 
 Open second terminal → go to same DBS directory:
 
 cd /u01/app/oracle/product/19.0.0/dbhome_1/dbs
+
+** Then type vi createsayali.sql
+
+<img width="2689" height="869" alt="image" src="https://github.com/user-attachments/assets/bad77add-50f2-450c-8c02-156518ba5f4a" />
+
+Save the file: :wq!
+
+11. Give permission
+
+<img width="2670" height="1029" alt="image" src="https://github.com/user-attachments/assets/d4def7bc-4fc5-41ec-961c-e926352df871" />
+
+12. Execute the file
+
+go in terminal 1 
+
+@/u01/app/oracle/product/19.0.0/dbhome_1/dbs/createdbsayali.sql
+
+<img width="1411" height="148" alt="image" src="https://github.com/user-attachments/assets/09f44b82-dcaa-4354-815c-d334a6bc4af2" />
+ 
+*** IF EVERYTHING WILL BE CORRECT THEN YOU WILL GET DATABASE CREATED MESSAGE
+
+13. Run dictionary creation scripts
+
+@?/rdbms/admin/catalog.sql
+
+It will take some time
+
+<img width="2658" height="1507" alt="image" src="https://github.com/user-attachments/assets/7252bdda-39a2-4cc9-b626-196ea81b550c" />
+
+
+14. Load PL/SQL packages
+
+@?/rdbms/admin/catproc.sql
+
+
+
+
+
 
