@@ -42,8 +42,43 @@
 
 <img width="2878" height="888" alt="image" src="https://github.com/user-attachments/assets/ffedfbaf-f1d6-4914-ae5c-ff3e9b6f021c" />
 
-12. 
+Backup – Day 2
 
+1. Level 0 Backup
 
+Level 0 = Full Backup + Tag mark
+
+* This is the base backup.
+
+* RMAN stores all blocks required to rebuild the database.
+
+* uture incremental backups (Level 1) use this as the baseline.
+
+* Command: 
+
+BACKUP INCREMENTAL LEVEL 0 DATABASE;
+
+2. Incremental Backup
+
+RMAN supports two types of incremental backups:
+
+2.1 Differential Incremental
+
+Backs up only the blocks changed since the last Level 0 OR last Level 1
+
+This is space-efficient but has multiple dependency chains.
+
+Command: BACKUP INCREMENTAL LEVEL 1 DATABASE;
+
+Differential Backup Example (Mon–Sat)
+
+Sun⇒ Level 0 (full backup)
+Mon⇒ L1 → changes from Sun to Mon
+Tue⇒ L1 → changes from Mon to Tue
+Wed⇒ L1 → changes from Tue to Wed
+Thu⇒ L1 → changes from Wed to Thu
+Fri⇒ L1 → changes from Thu to Fri
+Sat⇒ L1 → changes from Fri to Sat
+Sun⇒ New L0
 
 
