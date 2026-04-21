@@ -52,7 +52,7 @@ Level 0 = Full Backup + Tag mark
 
 * RMAN stores all blocks required to rebuild the database.
 
-* uture incremental backups (Level 1) use this as the baseline.
+* future incremental backups (Level 1) use this as the baseline.
 
 * Command: 
 
@@ -62,7 +62,7 @@ BACKUP INCREMENTAL LEVEL 0 DATABASE;
 
 RMAN supports two types of incremental backups:
 
-2.1 Differential Incremental
+*******.    2.1 Differential Incremental
 
 Backs up only the blocks changed since the last Level 0 OR last Level 1
 
@@ -73,12 +73,57 @@ Command: BACKUP INCREMENTAL LEVEL 1 DATABASE;
 Differential Backup Example (Mon–Sat)
 
 Sun⇒ Level 0 (full backup)
+
 Mon⇒ L1 → changes from Sun to Mon
+
 Tue⇒ L1 → changes from Mon to Tue
+
 Wed⇒ L1 → changes from Tue to Wed
+
 Thu⇒ L1 → changes from Wed to Thu
+
 Fri⇒ L1 → changes from Thu to Fri
+
 Sat⇒ L1 → changes from Fri to Sat
+
 Sun⇒ New L0
+
+** Dependency: If Monday’s backup is missing, Tuesday cannot be recovered. Advantage: Takes less space. **
+
+2.2 Cumulative Incremental
+
+Backs up all blocks changed since the last Level 0 only.
+
+Command:
+
+BACKUP INCREMENTAL LEVEL 1 CUMULATIVE DATABASE;
+
+Cumulative Example (Mon–Sat)
+
+Sun⇒ Level 0
+
+Mon⇒ L1 (Sun → Mon)
+
+Tue⇒ L1 (Sun → Tue)
+
+Wed⇒ L1 (Sun → Wed)
+
+Thu⇒ L1 (Sun → Thu)
+
+Fri⇒ L1 (Sun → Fri)
+
+Sat⇒ L1 (Sun → Sat)
+
+Sun⇒ New L0
+
+Advantage: If a Tue/Thu backup is missing → recovery still possible using Sat backup. Reliable & easier recovery. Disadvantage: Takes more storage.
+
+######.    RMAN Parameters
+
+When we run:
+
+SHOW ALL;
+
+
 
 
