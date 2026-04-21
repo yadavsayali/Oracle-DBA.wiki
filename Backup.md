@@ -90,6 +90,9 @@ Sun⇒ New L0
 
 ** Dependency: If Monday’s backup is missing, Tuesday cannot be recovered. Advantage: Takes less space. **
 
+<img width="2872" height="680" alt="image" src="https://github.com/user-attachments/assets/a55df1b8-40b8-4acf-8275-0ab388a054ce" />
+ 
+
 2.2 Cumulative Incremental
 
 Backs up all blocks changed since the last Level 0 only.
@@ -118,11 +121,8 @@ Sun⇒ New L0
 
 Advantage: If a Tue/Thu backup is missing → recovery still possible using Sat backup. Reliable & easier recovery. Disadvantage: Takes more storage.
 
-######.    RMAN Parameters
+<img width="2865" height="869" alt="image" src="https://github.com/user-attachments/assets/7591c63f-71e6-49b1-bff1-6d3b5a15c6f1" />
 
-When we run:
-
-SHOW ALL;
 
 
 
