@@ -123,6 +123,15 @@ Advantage: If a Tue/Thu backup is missing → recovery still possible using Sat 
 
 <img width="2865" height="869" alt="image" src="https://github.com/user-attachments/assets/7591c63f-71e6-49b1-bff1-6d3b5a15c6f1" />
 
+<img width="1600" height="833" alt="image" src="https://github.com/user-attachments/assets/709a2a10-d5f2-47f7-8e7a-4efb497ec65e" />
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------
+
+### RESTORE AND RECOVERY ###
+
+
+
 
 
 
