@@ -132,6 +132,27 @@ Advantage: If a Tue/Thu backup is missing → recovery still possible using Sat 
 
 ### RESTORE AND RECOVERY ###
 
+<img width="1600" height="813" alt="image" src="https://github.com/user-attachments/assets/2594e69e-8790-407a-88c8-eba6d7e9fc18" />
+
+1. How to Restore spfile.?
+
+* spfile restore will happen with nomount
+
+<img width="725" height="584" alt="image" src="https://github.com/user-attachments/assets/5a2f2032-cda7-479f-8568-930e67a64b01" />
+
+2. How to Restore Controlfile ?
+
+<img width="866" height="806" alt="image" src="https://github.com/user-attachments/assets/47016c83-e135-4e1d-85e1-e8d9717be9db" />
+
+3. How to Restore Datafile ?
+
+<img width="1059" height="216" alt="image" src="https://github.com/user-attachments/assets/3abfa6e2-38be-40f4-9857-5efdb3e3729d" />
+
+
+
+
+
+
 
 
 
