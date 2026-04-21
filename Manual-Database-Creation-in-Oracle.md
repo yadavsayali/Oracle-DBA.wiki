@@ -15,6 +15,8 @@ ls -ltr
 
 <img width="1614" height="930" alt="image" src="https://github.com/user-attachments/assets/64cc139e-6c09-4a4e-aad8-e0d7ebe28c20" />
 
+** Type vi /etc/oratab - Then edit the name 
+
 * Create your new init file: vi initsayali.ora
 
 Paste the content of init.ora into this file and modify the following:
