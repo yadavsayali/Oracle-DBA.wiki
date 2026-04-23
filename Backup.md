@@ -188,7 +188,11 @@ Go to terminal 3
 
 <img width="2621" height="1267" alt="image" src="https://github.com/user-attachments/assets/37eb6cf1-cf20-43d5-83c3-db728097d20b" />
 
+Will do restore and recover Database
 
+<img width="2880" height="1308" alt="image" src="https://github.com/user-attachments/assets/a5b3d844-3cb0-4fc9-a0e1-15b7d0766418" />
+
+<img width="2880" height="810" alt="image" src="https://github.com/user-attachments/assets/2b2ee933-32d8-4fea-855c-35140a38f25c" />
 
 3. How to Restore Datafile ?
 
