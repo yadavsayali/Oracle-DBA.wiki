@@ -130,7 +130,7 @@ Advantage: If a Tue/Thu backup is missing → recovery still possible using Sat 
 
 -------------------------------------------------------------------------------------------------------------------------------------------
 
-### RESTORE AND RECOVERY ###
+### RESTORE AND RECOVERY ### = spfile, controlfile and datafile
 
 <img width="1600" height="813" alt="image" src="https://github.com/user-attachments/assets/2594e69e-8790-407a-88c8-eba6d7e9fc18" />
 
@@ -197,6 +197,30 @@ Will do restore and recover Database
 3. How to Restore Datafile ?
 
 <img width="1059" height="216" alt="image" src="https://github.com/user-attachments/assets/3abfa6e2-38be-40f4-9857-5efdb3e3729d" />
+
+* First will go to sql promt 
+
+<img width="1466" height="706" alt="image" src="https://github.com/user-attachments/assets/a481847c-5f7a-4713-a561-654940b32338" />
+
+Then will check our datafile location
+
+<img width="1185" height="446" alt="image" src="https://github.com/user-attachments/assets/7d97945e-7b83-48dc-83ae-ca51bb11d7a3" />
+
+Now will delete datafile, For that will go to terminal 3
+
+<img width="1396" height="809" alt="image" src="https://github.com/user-attachments/assets/1930cc13-84d3-4025-ae49-51ca6944a3ad" />
+
+** Now ill go to Termainl 2 in RMAN prompt 
+
+<img width="1626" height="1016" alt="image" src="https://github.com/user-attachments/assets/1c338372-33b5-4803-8a1c-de7cd9bb6b7b" />
+
+No will do restore database; recover database; and alter database open;
+
+<img width="2880" height="1506" alt="image" src="https://github.com/user-attachments/assets/e9b6d6d4-5b50-4270-807b-70ae331d129e" />
+
+----------------------------------------------------------------------------------------------------------------------------------------------
+
+
 
 
 
