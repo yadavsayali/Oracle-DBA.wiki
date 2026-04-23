@@ -140,7 +140,39 @@ Advantage: If a Tue/Thu backup is missing → recovery still possible using Sat 
 
 <img width="725" height="584" alt="image" src="https://github.com/user-attachments/assets/5a2f2032-cda7-479f-8568-930e67a64b01" />
 
+open Terminal one login with rman target/
+RMAN- First delete backup; then type backup database plus archivelog;
+
+<img width="1992" height="1129" alt="image" src="https://github.com/user-attachments/assets/a2c41221-354b-46ed-a8b8-b79d4632030a" />
+ 
+Open terminal 2 = 
+
+<img width="1834" height="1081" alt="image" src="https://github.com/user-attachments/assets/b57f9304-aa76-4c4c-88a7-5cac4d31e54c" />
+
+Open terminal 3= Remove spfile and pfile
+
+<img width="1818" height="800" alt="image" src="https://github.com/user-attachments/assets/9f657e16-f54f-49b8-86d4-08bef05461cd" />
+
+Now when we are gong into Terminal 2 to do startup will et this error as spfile and pfile are deleted
+
+<img width="1985" height="197" alt="image" src="https://github.com/user-attachments/assets/8948ef13-18d5-4638-83c4-95e5dcaad30a" />
+
+Now go into RMAN 
+
+<img width="1999" height="1153" alt="image" src="https://github.com/user-attachments/assets/5d7d7de9-d0e3-47ff-ad58-0970374b892f" />
+
+Instance given in Terminal 2 hence we can restore spfile 
+
+* First will get restore finished then,
+
+will do shutdown immediate; and then startup
+
+<img width="2831" height="1496" alt="image" src="https://github.com/user-attachments/assets/ed2521b2-9645-44f6-9d64-1b202f5bc65e" />
+
+
 2. How to Restore Controlfile ?
+
+
 
 <img width="866" height="806" alt="image" src="https://github.com/user-attachments/assets/47016c83-e135-4e1d-85e1-e8d9717be9db" />
 
