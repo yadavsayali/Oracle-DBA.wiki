@@ -50,7 +50,7 @@ Backup & Recovery – Day 1
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
-### Backup – Day 2
+### Backup – Day 2 ** Level 0 backup, Incremental Backup, Cumulative Incremental
 
 1. Level 0 Backup
 
