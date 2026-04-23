@@ -220,7 +220,12 @@ No will do restore database; recover database; and alter database open;
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
-[text](url) Backup Day : 4 
+### Backup Day : 4 
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+When a datafile becomes missing, corrupted, or accidentally deleted, a DBA should restore only that affected file while keeping the database running as much as possible.
+
+1. SYSTEM Datafile (system01.dbf)
 
 
 
