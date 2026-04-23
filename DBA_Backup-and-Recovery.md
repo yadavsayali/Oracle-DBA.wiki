@@ -142,7 +142,6 @@ Advantage: If a Tue/Thu backup is missing → recovery still possible using Sat 
 
 RESTORE AND RECOVERY ### = spfile, controlfile and datafile
 
-----------------------------------------------------------------------------------------------------------------------------------------------
 
 <img width="1600" height="813" alt="image" src="https://github.com/user-attachments/assets/2594e69e-8790-407a-88c8-eba6d7e9fc18" />
 
