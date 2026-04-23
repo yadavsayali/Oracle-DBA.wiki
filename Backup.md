@@ -178,6 +178,18 @@ will do shutdown immediate; and then startup
 
 <img width="1255" height="816" alt="image" src="https://github.com/user-attachments/assets/e2946664-22be-40c2-b55e-2c30f375110a" />
 
+Now will delete controlfile manually
+
+Go to terminal 3 
+
+<img width="1488" height="893" alt="image" src="https://github.com/user-attachments/assets/f833c784-4439-4cac-9a74-25dbb4e6de32" />
+
+*** Now come in terminal 2
+
+<img width="2621" height="1267" alt="image" src="https://github.com/user-attachments/assets/37eb6cf1-cf20-43d5-83c3-db728097d20b" />
+
+
+
 3. How to Restore Datafile ?
 
 <img width="1059" height="216" alt="image" src="https://github.com/user-attachments/assets/3abfa6e2-38be-40f4-9857-5efdb3e3729d" />
