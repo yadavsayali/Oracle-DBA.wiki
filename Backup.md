@@ -172,6 +172,12 @@ will do shutdown immediate; and then startup
 
 2. How to Restore Controlfile ?
 
+* First will check control file location by typing select name from v$controlfile; then will do shutdown immediate;
+
+<img width="1255" height="816" alt="image" src="https://github.com/user-attachments/assets/e2946664-22be-40c2-b55e-2c30f375110a" />
+
+
+
 
 
 <img width="866" height="806" alt="image" src="https://github.com/user-attachments/assets/47016c83-e135-4e1d-85e1-e8d9717be9db" />
