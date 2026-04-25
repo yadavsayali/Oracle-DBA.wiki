@@ -232,7 +232,28 @@ No will do restore database; recover database; and alter database open;
 
 When a datafile becomes missing, corrupted, or accidentally deleted, a DBA should restore only that affected file while keeping the database running as much as possible.
 
-1. SYSTEM Datafile (system01.dbf)
+1. USER Datafiles (Example: users01.dbf)
+
+These can be taken offline while DB is running.
+
+If USERS datafile is missing
+
+* Offline the datafile (DB stays open)
+
+Terminal 1: 
+
+<img width="1427" height="1005" alt="image" src="https://github.com/user-attachments/assets/566ff134-f3ec-4b19-9ca9-ed105e572086" />
+
+Terminal 2:
+
+<img width="1490" height="1018" alt="image" src="https://github.com/user-attachments/assets/45ac4083-8c00-4d90-b923-1c628f65658f" />
+
+Terminal 3: Copy the file from terminal 2
+
+<img width="1501" height="1025" alt="image" src="https://github.com/user-attachments/assets/f21353a0-7397-4818-a1db-b2465f3ed051" />
+
+
+
 
 
 
