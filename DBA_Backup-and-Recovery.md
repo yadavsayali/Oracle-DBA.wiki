@@ -258,6 +258,36 @@ Terminal 3: Copy the file from terminal 2
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
+** A refresh means restoring a production database (PROD) backup taken from Server-1 onto Server-2.
+
+1.1 Environment Setup- Open 1 Terminal
+
+<img width="1350" height="780" alt="image" src="https://github.com/user-attachments/assets/fbd2f617-8853-4996-8cbf-892ce7972b8b" />
+
+On this server we perform:
+
+<img width="1437" height="544" alt="image" src="https://github.com/user-attachments/assets/f843e8d2-db1f-44b3-acf4-c44db07f2690" />
+
+* This backup must then be transferred to Server-2.
+
+Open Terminal 2:
+
+We are checking the packup and moving it to shared folder
+
+<img width="1756" height="1171" alt="image" src="https://github.com/user-attachments/assets/c06e68e4-571e-447a-98e1-5f6e827342a6" />
+
+Ways to transfer:
+
+SCP (secure copy)
+
+Shared folder
+
+Pen drive
+
+Google Drive / cloud
+
+
+
 
 
 
