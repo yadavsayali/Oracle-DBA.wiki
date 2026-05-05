@@ -317,9 +317,33 @@ Now in Terminal one copy the backup which is available in Download folder to /u0
 <img width="1202" height="47" alt="image" src="https://github.com/user-attachments/assets/d4b8597e-54a1-4429-90e3-26e08e0fbf9b" />
 <img width="1643" height="140" alt="image" src="https://github.com/user-attachments/assets/db185c6f-3e10-4219-be65-4de3fbf6fa2d" />
 
+
+Edit the SID by clicking vi /etc/oratab ---- Add PROD SID of another system
+
+<img width="1496" height="1051" alt="image" src="https://github.com/user-attachments/assets/258176ca-cbd0-4d03-870f-0d4db086e7a3" />
+
 * Open terminal 2 set the environment and then go to RMAN  And do Startup nomonut;
 
 <img width="1589" height="847" alt="image" src="https://github.com/user-attachments/assets/54937c62-f782-4db8-9c1d-d72ff01e2ac7" />
+
+Now restore 
+
+<img width="1798" height="958" alt="image" src="https://github.com/user-attachments/assets/b3e04819-6f8b-4a40-91f5-2b2564c32abd" />
+
+Create pfile from spfile
+
+<img width="1493" height="404" alt="image" src="https://github.com/user-attachments/assets/0f814b9c-8b37-48b6-95c9-9adde72bd17f" />
+
+Now go to dbs location 
+
+<img width="1425" height="805" alt="image" src="https://github.com/user-attachments/assets/508d72ef-85e2-4087-8a99-17c21c857b3b" />
+
+
+
+
+
+
+
 
 
 
