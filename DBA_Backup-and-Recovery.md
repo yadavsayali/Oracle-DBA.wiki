@@ -338,6 +338,36 @@ Now go to dbs location
 
 <img width="1425" height="805" alt="image" src="https://github.com/user-attachments/assets/508d72ef-85e2-4087-8a99-17c21c857b3b" />
 
+Now you will be able to see initprod.ora file go to that cat initprod.ora and then make directories as below
+
+<img width="2880" height="1519" alt="image" src="https://github.com/user-attachments/assets/bc336ac3-c9c5-4938-84e6-be4ba366d01e" />
+
+* Now go to the RMAN
+
+<img width="1252" height="661" alt="image" src="https://github.com/user-attachments/assets/dc9de6f1-9c44-4a5d-b69b-aab2f2a072df" />
+
+Now start the catalog
+
+<img width="2320" height="1031" alt="image" src="https://github.com/user-attachments/assets/681c8b06-93ed-43c8-a5ec-0c6537231103" />
+
+* Now do the restore and recover database
+
+<img width="2502" height="673" alt="image" src="https://github.com/user-attachments/assets/f191dd54-0414-4b80-938d-971c779eca61" />
+
+<img width="1636" height="705" alt="image" src="https://github.com/user-attachments/assets/7b7105d9-566a-44e7-82ac-7e7cb0a18c59" />
+
+NOW
+
+<img width="797" height="240" alt="image" src="https://github.com/user-attachments/assets/0a8be5e5-f4ad-449a-b0a3-d54d8f47f877" />
+
+Then go to sql you will able to see all database it means we have done with : Database Restore/Refresh from One Server to Another
+
+<img width="1696" height="1334" alt="image" src="https://github.com/user-attachments/assets/e27bc833-6c24-43ef-a9bd-6e6e8c28ce07" />
+
+
+
+
+
 
 
 
