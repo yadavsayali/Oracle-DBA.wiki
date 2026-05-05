@@ -286,6 +286,41 @@ Pen drive
 
 Google Drive / cloud
 
+* I Am doing by using SHARED FOLDER way:
+
+<img width="2684" height="1497" alt="image" src="https://github.com/user-attachments/assets/03ac9935-cbf2-45f6-906f-3faabeb7cc9b" />
+
+<img width="1856" height="691" alt="image" src="https://github.com/user-attachments/assets/91461e1a-841c-47fd-ae54-1cb9384f21cb" />
+
+<img width="1986" height="915" alt="image" src="https://github.com/user-attachments/assets/6d041c59-4a83-44fb-9a1c-23c71bf228e5" />
+
+Now go to gmail through FIREFOX OF VM and then open drive and make new shared folder and paste the download folder into it
+
+It means your backup is saved in SHARED FOLDER 
+
+<img width="1815" height="381" alt="image" src="https://github.com/user-attachments/assets/ee2601a3-b5d7-4011-8d38-1fc59cae1330" />
+
+Now close this Machine and open another one
+
+* First go to the root user and create directory by using mkdir-p /u03/backup
+
+Then open gmail through FIREFOX and Downlaod the backup which is there in drive so that it will directly come in Downloads folder of machine
+
+<img width="1522" height="782" alt="image" src="https://github.com/user-attachments/assets/e5da6bf2-4ee2-49c6-9f02-135bf8bcf1ed" />
+
+Now time to give permission to newly created Directory which is /u03/backup
+
+<img width="1561" height="411" alt="image" src="https://github.com/user-attachments/assets/57a0e231-f693-4fae-aaeb-92f2f0da0cbf" />
+
+Now in Terminal one copy the backup which is available in Download folder to /u03/backup 
+
+<img width="1202" height="47" alt="image" src="https://github.com/user-attachments/assets/d4b8597e-54a1-4429-90e3-26e08e0fbf9b" />
+<img width="1643" height="140" alt="image" src="https://github.com/user-attachments/assets/db185c6f-3e10-4219-be65-4de3fbf6fa2d" />
+
+
+
+
+
 
 
 
