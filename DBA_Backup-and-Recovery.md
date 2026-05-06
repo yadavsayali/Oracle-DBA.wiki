@@ -368,6 +368,13 @@ Then go to sql you will able to see all database it means we have done with : Da
 
 ### Backup Day : 5 ** Clone Database (Duplicate Database)
 
+* Will require again 2 machine for clone process- First set the network and ram 
+
+<img width="2392" height="1249" alt="image" src="https://github.com/user-attachments/assets/fbd82668-dd79-45b2-8aff-1187f915dd1f" />
+<img width="2392" height="1249" alt="image" src="https://github.com/user-attachments/assets/fbd82668-dd79-45b2-8aff-1187f915dd1f" />
+
+
+
 
 
 
