@@ -371,7 +371,48 @@ Then go to sql you will able to see all database it means we have done with : Da
 * Will require again 2 machine for clone process- First set the network and ram 
 
 <img width="2392" height="1249" alt="image" src="https://github.com/user-attachments/assets/fbd82668-dd79-45b2-8aff-1187f915dd1f" />
-<img width="2392" height="1249" alt="image" src="https://github.com/user-attachments/assets/fbd82668-dd79-45b2-8aff-1187f915dd1f" />
+
+Now set the network manually in both system like,
+
+<img width="1760" height="1238" alt="image" src="https://github.com/user-attachments/assets/cf66f379-28ff-4564-94cf-634a87956ff9" />
+
+Now will open terminal will go to ifconfig where we can see our manual network will do ping action there
+
+<img width="1617" height="1060" alt="image" src="https://github.com/user-attachments/assets/47dbb5d9-94b5-4c84-85f2-d4c7d966cdfc" />
+
+Do same with another machine both machine will run PING Command stop by pressing CTL+C
+
+Now in one machine will open Termianl 2 and will try to set environment with available sid if it works fine will process with that system
+
+<img width="1559" height="1075" alt="image" src="https://github.com/user-attachments/assets/24e01a97-1477-44e5-a5ee-37edf40e83bd" />
+
+Here prod SID is working fine hence will work with this machine first
+
+Will configure listener -  !netmgr
+
+<img width="1658" height="350" alt="image" src="https://github.com/user-attachments/assets/c87ce743-e423-443e-a2bf-cfd8d2acc599" />
+
+Will start the listener
+
+<img width="814" height="93" alt="image" src="https://github.com/user-attachments/assets/19ebaf93-865e-4d22-a948-280be7a1a1b7" />
+
+Now will take backup by going init RMAN
+
+<img width="1626" height="994" alt="image" src="https://github.com/user-attachments/assets/19f2e4ab-f23e-4ee7-ab57-364322cb9e08" />
+
+Now will work on password file - will go to dbs location
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
