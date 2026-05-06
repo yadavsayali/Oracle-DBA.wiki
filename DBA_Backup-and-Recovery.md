@@ -364,6 +364,9 @@ Then go to sql you will able to see all database it means we have done with : Da
 
 <img width="1696" height="1334" alt="image" src="https://github.com/user-attachments/assets/e27bc833-6c24-43ef-a9bd-6e6e8c28ce07" />
 
+----------------------------------------------------------------------------------------------------------------------------------------------
+
+### Backup Day : 5 ** Clone Database (Duplicate Database)
 
 
 
