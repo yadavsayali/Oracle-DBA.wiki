@@ -400,7 +400,69 @@ Now will take backup by going init RMAN
 
 <img width="1626" height="994" alt="image" src="https://github.com/user-attachments/assets/19f2e4ab-f23e-4ee7-ab57-364322cb9e08" />
 
-Now will work on password file - will go to dbs location
+Now will work on password file - will go to dbs location-Will check for password file
+
+If password file is missing create it manually 
+
+export ORACLE_HOME=/u01/app/oracle/product/19.0.0/dbhome_1
+
+export ORACLE_SID=prod
+
+export PATH=$ORACLE_HOME/bin:$PATH
+
+export LD_LIBRARY_PATH=$ORACLE_HOME/lib
+
+export ORACLE_BASE=/u01/app/oracle
+
+verify = env | grep ORACLE
+
+Then run  - cd $ORACLE_HOME/bin
+
+and from bin run 
+
+./orapwd file=$ORACLE_HOME/dbs/orapwPROD password=oracle entries=10
+
+Now check in dbs location by pressing ll you will get your password file
+
+<img width="1633" height="854" alt="image" src="https://github.com/user-attachments/assets/d26cc9b9-ca31-4222-94c6-8050ac6ad703" />
+
+We are in 192.168.56.10 loction will send password file to 192.168.56.11 location
+
+<img width="2263" height="586" alt="image" src="https://github.com/user-attachments/assets/eea7570b-337f-46c5-ade5-427c0dd9d984" />
+
+*** NOW WILL GO TO ANOTHER MACHINE 192.168.56.11 ***
+
+Will go to vi /etc/oratab and will add new SID=PRODC
+
+<img width="1571" height="865" alt="image" src="https://github.com/user-attachments/assets/ca5267bd-0ebd-4692-8616-7a54148a6313" />
+
+** Now go to netmgr and then in service naming
+
+* service naming : net service name-prod -> tcp/ip -> host name = 192.168.56.10 -> service name-prod -> Finish -> save network config
+
+<img width="1692" height="847" alt="image" src="https://github.com/user-attachments/assets/78b469ba-e600-440b-9d07-6ee3731f0423" />
+
+Now run tnsping prod command
+
+Go to dns location - you will able to see both password files
+
+<img width="1417" height="410" alt="image" src="https://github.com/user-attachments/assets/0305b93b-2a66-4610-81ea-12682bb35926" />
+
+Now go to vi initprodc.ora and wil add db_name=prod
+
+<img width="465" height="185" alt="image" src="https://github.com/user-attachments/assets/9d980884-6f9d-40ee-ac5a-08cc7689e12e" />
+
+Now will make directories
+
+<img width="2137" height="334" alt="image" src="https://github.com/user-attachments/assets/e0e9c628-f696-4e12-aecc-f2b9a0873fca" />
+
+will set enviornment and then will do startup nomount 
+
+
+
+
+
+
 
 
 
