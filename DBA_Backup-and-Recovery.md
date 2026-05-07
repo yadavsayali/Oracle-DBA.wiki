@@ -458,6 +458,15 @@ Now will make directories
 
 will set enviornment and then will do startup nomount 
 
+<img width="1482" height="803" alt="image" src="https://github.com/user-attachments/assets/802e9d9e-aedb-42f5-894c-034041b49d0d" />
+
+Now will go to SYS
+
+<img width="1599" height="429" alt="image" src="https://github.com/user-attachments/assets/8d0a118e-5118-4865-89e7-32ad5c53dcb0" />
+
+
+
+
 
 
 
