@@ -466,6 +466,23 @@ Now will go to SYS
 
 Now run the command
 
+run{
+DUPLICATE DATABASE TO prodc FROM ACTIVE DATABASE
+SPFILE
+parameter_value_convert('prod','prodc')
+set db_file_name_convert='/u01/app/oracle/oradata/PROD/','/u01/app/oracle/oradata/PRODC/'
+set log_file_name_convert='/u01/app/oracle/oradata/PROD/','/u01/app/oracle/oradata/PRODC/'
+set control_files='/u01/app/oracle/oradata/PRODC/control01.ctl','/u01/app/oracle/flash_recovery_area/PRODC/control02.ctl'
+set db_name='prodc'
+NOFILENAMECHECK;
+}
+
+----------------------------------------------------------------------------------------------------------------------------------------------
+
+*** Logical Backup Day 1 **
+
+
+
 
 
 
