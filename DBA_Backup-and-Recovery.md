@@ -464,6 +464,10 @@ Now will go to SYS
 
 <img width="1599" height="429" alt="image" src="https://github.com/user-attachments/assets/8d0a118e-5118-4865-89e7-32ad5c53dcb0" />
 
+Now run the command
+
+
+
 
 
 
