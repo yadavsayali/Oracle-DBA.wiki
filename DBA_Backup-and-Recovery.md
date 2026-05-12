@@ -551,6 +551,12 @@ Now will do RESTORE using IMPDP
 
 <img width="2443" height="1046" alt="image" src="https://github.com/user-attachments/assets/1608ca6b-e613-453a-857d-cdcffe52be39" />
 
+Now will use remap command to change the name of schema,tablespace
+
+<img width="1876" height="661" alt="image" src="https://github.com/user-attachments/assets/19c85b66-bc5f-40a3-b678-f9276f3a45a4" />
+
+
+
 
 
 
