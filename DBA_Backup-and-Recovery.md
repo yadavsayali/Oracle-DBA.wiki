@@ -513,7 +513,7 @@ Now will take full backup it will take some more time as we are taking full back
 <img width="2504" height="488" alt="image" src="https://github.com/user-attachments/assets/85c3fb6f-da99-4c35-82ab-3bed9409ee2e" />
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
-Backup- Logical Day -2 **
+## Backup- Logical Day -2 **
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
