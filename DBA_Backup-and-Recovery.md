@@ -555,6 +555,17 @@ Now will use remap command to change the name of schema,tablespace
 
 <img width="1876" height="661" alt="image" src="https://github.com/user-attachments/assets/19c85b66-bc5f-40a3-b678-f9276f3a45a4" />
 
+Parameter File (PARFILE)- PAR BACKUP
+
+A parameter file .par stores EXPDP parameters in a file instead of typing a long command.
+
+This is recommended in real projects.
+
+Go in vi scott_emp.par  and write
+
+<img width="845" height="510" alt="image" src="https://github.com/user-attachments/assets/3f70b09a-d59e-437a-81e8-75f798384e0b" />
+
+
 
 
 
