@@ -521,6 +521,37 @@ Now will take full backup it will take some more time as we are taking full back
 ## Backup- Logical Day -2  ** RESTORE **
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
+Terminal 1: start the database
+
+<img width="1517" height="985" alt="image" src="https://github.com/user-attachments/assets/f93c73d6-a219-4a0a-8c1d-dcf47a4e24e8" />
+
+Terminal 2 - Clear the taken backup
+
+<img width="1592" height="922" alt="image" src="https://github.com/user-attachments/assets/ec686a35-0b29-4a6a-b754-c8a0b6e78c3a" />
+
+Terminal 1 - create and give permission to directory 
+
+<img width="1491" height="367" alt="image" src="https://github.com/user-attachments/assets/da3ef8a0-86ee-43d3-ba9f-a0a27b00279a" />
+ 
+Now take backup
+
+<img width="2340" height="1052" alt="image" src="https://github.com/user-attachments/assets/67c99e8a-4148-420c-90ed-4a8385929d50" />
+
+** Now check user status
+
+<img width="589" height="96" alt="image" src="https://github.com/user-attachments/assets/c531ed10-b3b2-4d6c-9cc9-f73051d43336" />
+
+<img width="1530" height="549" alt="image" src="https://github.com/user-attachments/assets/c8cd242e-4897-4c6d-9a40-c22b44af5103" />
+
+Now drop the user
+
+<img width="581" height="469" alt="image" src="https://github.com/user-attachments/assets/9c888463-3a20-41e5-9d5a-e127e4323f10" />
+
+Now will do RESTORE using IMPDP
+
+<img width="2443" height="1046" alt="image" src="https://github.com/user-attachments/assets/1608ca6b-e613-453a-857d-cdcffe52be39" />
+
+
 
 
 
