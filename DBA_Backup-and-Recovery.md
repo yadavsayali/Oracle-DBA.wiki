@@ -474,6 +474,51 @@ Now run the command
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
+<img width="1600" height="834" alt="image" src="https://github.com/user-attachments/assets/5d2b0cc8-f657-4e20-8228-9b76ee4c7d45" />
+
+Open the terminal and start the instance 
+
+<img width="1455" height="996" alt="image" src="https://github.com/user-attachments/assets/bfe0ad71-8d2d-4917-9fed-8490958436f0" />
+
+Now go in 2nd Terminal and create directory u02 and grant permission
+
+<img width="1534" height="531" alt="image" src="https://github.com/user-attachments/assets/e7405f26-6522-41ef-ac5c-20910541423d" />
+
+Now in terminal 1 create physical directory 
+
+<img width="1146" height="139" alt="image" src="https://github.com/user-attachments/assets/c6590f1f-679c-457c-a767-8c5a1ba3c5fb" />
+
+And grant the permission
+
+<img width="1105" height="252" alt="image" src="https://github.com/user-attachments/assets/aa35fc8d-1639-44a7-8ba0-8e2416b66ba0" />
+
+Now take backup go in terminal 3
+
+<img width="2635" height="834" alt="image" src="https://github.com/user-attachments/assets/873be9bc-c07f-4ccd-be65-9840e4cd0717" />
+
+now check backup from terminal 2
+
+<img width="1747" height="680" alt="image" src="https://github.com/user-attachments/assets/cdbd27e7-c723-4d72-acff-42b568974dfe" />
+
+Now will take user table spaces backup
+
+<img width="2474" height="788" alt="image" src="https://github.com/user-attachments/assets/97042dc9-d700-441c-b153-1093d8149857" />
+
+Now will take schema level backup
+
+<img width="2342" height="902" alt="image" src="https://github.com/user-attachments/assets/1f60873f-a855-44aa-b6c0-2415cd4461f1" />
+
+Now will take full backup it will take some more time as we are taking full backup
+
+<img width="2504" height="488" alt="image" src="https://github.com/user-attachments/assets/85c3fb6f-da99-4c35-82ab-3bed9409ee2e" />
+
+----------------------------------------------------------------------------------------------------------------------------------------------
+Backup- Logical Day -2 **
+
+
+
+
+
 
 
 
