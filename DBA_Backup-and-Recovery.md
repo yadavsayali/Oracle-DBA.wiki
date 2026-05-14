@@ -565,6 +565,17 @@ Go in vi scott_emp.par  and write
 
 <img width="845" height="510" alt="image" src="https://github.com/user-attachments/assets/3f70b09a-d59e-437a-81e8-75f798384e0b" />
 
+give permission
+
+<img width="1166" height="133" alt="image" src="https://github.com/user-attachments/assets/efdc443e-1573-4888-b58a-45e93bd1f571" />
+
+Now take backup through expdp
+
+<img width="2175" height="863" alt="image" src="https://github.com/user-attachments/assets/e2280f55-3956-42ea-bb37-ae2949370ad6" />
+
+
+
+
 
 
 
