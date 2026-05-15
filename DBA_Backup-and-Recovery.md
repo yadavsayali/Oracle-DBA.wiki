@@ -589,6 +589,9 @@ Now check previous terminal
 
 #### Migration ## 
 
+<img width="1740" height="665" alt="image" src="https://github.com/user-attachments/assets/ec639bdb-f36a-47d7-af05-c64f2b4f4624" />
+
+
 Open one machine and 1 Terminal - start the instance
 
 <img width="919" height="959" alt="image" src="https://github.com/user-attachments/assets/f68d71ac-ca54-4013-ba73-5470474c5811" />
@@ -609,6 +612,50 @@ Open 2nd Terminal
 <img width="1520" height="664" alt="image" src="https://github.com/user-attachments/assets/745e8902-14df-452b-80c0-1dda739dfbc8" />
 
 open terminal 1 and take full backup as we have created new user and table
+
+<img width="2549" height="1110" alt="image" src="https://github.com/user-attachments/assets/16926fa8-b005-4181-aee8-90b99bba9065" />
+
+Now move the backup file full_prod.dmp to downloads folder 
+
+<img width="1391" height="74" alt="image" src="https://github.com/user-attachments/assets/75a1e194-a8e7-455c-827a-c24e84514cd3" />
+
+Now will start the another machine
+
+Terminal 1 - start the instance
+
+Terminal 2 create a directory /u02/impdp and give permission
+
+<img width="775" height="171" alt="image" src="https://github.com/user-attachments/assets/0bfa6796-7792-4231-81bc-a3caeba403ff" />
+
+Now copy full_prod.dmp to /u02/impdp
+
+<img width="1600" height="993" alt="image" src="https://github.com/user-attachments/assets/0bc71652-23e3-4193-a94c-05b6f82190a4" />
+
+Now check backup is reflecting in /u02/impdp
+
+<img width="1312" height="210" alt="image" src="https://github.com/user-attachments/assets/9dd53051-e3f5-4c85-9b6d-54bf2a718e9a" />
+
+Now go in Termianl 1
+
+<img width="1595" height="975" alt="image" src="https://github.com/user-attachments/assets/c0f2de7f-6cfd-4de7-8fa4-6fe4bae64441" />
+
+Once completed then run the command
+
+<img width="1429" height="942" alt="image" src="https://github.com/user-attachments/assets/fc0b3155-3ac3-466a-958b-b02eed48d6cd" />
+
+cHECK HOW MANY OBJECTS AND VALID AND INVALID
+
+Successfully we have taken backup from on machine to another for which we called as 'MIGRATION'
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+
+
+
+
+
+
+
 
 
 
