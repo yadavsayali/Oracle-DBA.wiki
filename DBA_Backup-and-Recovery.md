@@ -589,6 +589,29 @@ Now check previous terminal
 
 #### Migration ## 
 
+Open one machine and 1 Terminal - start the instance
+
+<img width="919" height="959" alt="image" src="https://github.com/user-attachments/assets/f68d71ac-ca54-4013-ba73-5470474c5811" />
+
+Now create one user 
+
+<img width="1487" height="470" alt="image" src="https://github.com/user-attachments/assets/62b659a3-cc99-42d2-adf4-b94b822b8079" />
+ 
+And one table
+
+<img width="1458" height="236" alt="image" src="https://github.com/user-attachments/assets/3952552e-d3bf-4edf-a81b-e5f77f620dfc" />
+
+<img width="1088" height="827" alt="image" src="https://github.com/user-attachments/assets/0446cde1-9632-4666-9004-182d690cf6d7" />
+
+
+Open 2nd Terminal
+
+<img width="1520" height="664" alt="image" src="https://github.com/user-attachments/assets/745e8902-14df-452b-80c0-1dda739dfbc8" />
+
+open terminal 1 and take full backup as we have created new user and table
+
+
+
 
 
 
