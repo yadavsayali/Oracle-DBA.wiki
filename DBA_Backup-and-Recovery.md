@@ -573,6 +573,19 @@ Now take backup through expdp
 
 <img width="2175" height="863" alt="image" src="https://github.com/user-attachments/assets/e2280f55-3956-42ea-bb37-ae2949370ad6" />
 
+** expdp job start or stop
+
+<img width="1747" height="851" alt="image" src="https://github.com/user-attachments/assets/4397bc11-b0ee-45c9-bcc0-735325a7cbd6" />
+
+Now open another Terminal 
+
+<img width="2591" height="621" alt="image" src="https://github.com/user-attachments/assets/1b67936b-236e-4f7d-81da-a7eaad2bd5ad" />
+
+Now check previous terminal 
+
+<img width="1342" height="549" alt="image" src="https://github.com/user-attachments/assets/b491311e-ce25-4caf-8d55-5d75e7c3c63a" />
+
+
 
 
 
