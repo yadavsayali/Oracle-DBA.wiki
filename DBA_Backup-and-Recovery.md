@@ -649,7 +649,7 @@ Successfully we have taken backup from on machine to another for which we called
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
-ASM - Automatic Storage Management
+## ASM - Automatic Storage Management
 
 1. Create the new machine from vm box then login from not listed as root user
 
