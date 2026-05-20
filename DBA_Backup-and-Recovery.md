@@ -649,13 +649,23 @@ Successfully we have taken backup from on machine to another for which we called
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
-## ASM - Automatic Storage Management
+## ASM - Automatic Storage Management**
 
 1. Create the new machine from vm box then login from not listed as root user
 
 2. Run guest addition disk 
 
 3. Download the grid software  https://drive.google.com/file/d/1cVhyf_xbyv5tPsOU38G-KmsTDS2rZLOv/view?usp=sharing
+
+4. From Devices add folder then do network connection automatic one and the in terminal run init 6 command
+
+5. Now again login with Root user and run ping google.com it will run so means network is set to stop press ctl+C
+
+6. Now run the command yum -y install oracleasm*
+
+7. Now run the command yum -y install kmod-oracleasm*
+
+8.
 
 
 
