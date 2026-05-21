@@ -661,11 +661,25 @@ Successfully we have taken backup from on machine to another for which we called
 
 5. Now again login with Root user and run ping google.com it will run so means network is set to stop press ctl+C
 
-6. Now run the command yum -y install oracleasm*
+6. Now run the command dnf update -y
 
-7. Now run the command yum -y install kmod-oracleasm*
 
-8.
+7. Now run the command dnf install -y oracle-database-preinstall-19c
+
+8.Installing ASM Library (ASMLib)
+
+Since this is OL 8.9 (lab), ASMLib was used.
+
+dnf install -y oracleasm-support
+
+*** User & Group Configuration
+
+<img width="992" height="132" alt="image" src="https://github.com/user-attachments/assets/85cf4580-7147-43ce-ba70-2ce65f999445" />
+
+ADD USERS:
+
+
+
 
 
 
