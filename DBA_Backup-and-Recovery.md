@@ -692,25 +692,20 @@ groupadd -g 54329 asmadmin
 Add users:
 
 usermod -a -G asmdba oracle
-
 useradd -u 54331 -g oinstall -G dba,asmdba,asmoper,asmadmin,racdba grid
 
 Set password:
 
 passwd oracle
-
 passwd grid
 
 4. Directory Structure:
 
 mkdir -p /u01/app/oracle/product/19.0.0/dbhome_1
-
 mkdir -p /u01/app/grid/product/19.0.0/grid_home
 
 chown -R oracle:oinstall /u01
-
 chown -R grid:oinstall /u01/app/grid
-
 chmod -R 775 /u01
 
 
