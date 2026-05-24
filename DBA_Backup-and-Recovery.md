@@ -651,32 +651,75 @@ Successfully we have taken backup from on machine to another for which we called
 
 ## ASM - Automatic Storage Management**
 
-1. Create the new machine from vm box then login from not listed as root user
+Create one machine normally
 
-2. Run guest addition disk 
+1. * dnf update -y
 
-3. Download the grid software  https://drive.google.com/file/d/1cVhyf_xbyv5tPsOU38G-KmsTDS2rZLOv/view?usp=sharing
+* dnf install -y oracle-database-preinstall-19c
 
-4. From Devices add folder then do network connection automatic one and the in terminal run init 6 command
+Run both commands first
 
-5. Now again login with Root user and run ping google.com it will run so means network is set to stop press ctl+C
+This Creates 
 
-6. Now run the command dnf update -y
+required groups
 
+Sets kernel parameters
 
-7. Now run the command dnf install -y oracle-database-preinstall-19c
+Configures limits
 
-8.Installing ASM Library (ASMLib)
+2. Installing ASM Library (ASMLib)
 
 Since this is OL 8.9 (lab), ASMLib was used.
 
+Downloaded manually via: https://www.oracle.com/linux/downloads/linux-asmlib-v8-downloads.html#
+
 dnf install -y oracleasm-support
 
-*** User & Group Configuration
+dnf localinstall oracleasmlib-3.1.1-1.el8.aarch64.rpm
 
-<img width="992" height="132" alt="image" src="https://github.com/user-attachments/assets/85cf4580-7147-43ce-ba70-2ce65f999445" />
+Verify:
 
-ADD USERS:
+rpm -qa | grep oracleasm
+
+3. User & Group Configuration
+
+groupadd -g 54327 asmdba
+
+groupadd -g 54328 asmoper
+
+groupadd -g 54329 asmadmin
+
+Add users:
+
+usermod -a -G asmdba oracle
+
+useradd -u 54331 -g oinstall -G dba,asmdba,asmoper,asmadmin,racdba grid
+
+Set password:
+
+passwd oracle
+
+passwd grid
+
+4. Directory Structure:
+
+mkdir -p /u01/app/oracle/product/19.0.0/dbhome_1
+
+mkdir -p /u01/app/grid/product/19.0.0/grid_home
+
+chown -R oracle:oinstall /u01
+
+chown -R grid:oinstall /u01/app/grid
+
+chmod -R 775 /u01
+
+
+
+
+
+
+
+
 
 
 
