@@ -649,7 +649,7 @@ Successfully we have taken backup from on machine to another for which we called
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
-## ASM - Automatic Storage Management**
+## ASM - Automatic Storage Management**. USING UTM 
 
 Create one machine normally
 
@@ -715,8 +715,17 @@ chmod -R 775 /u01
 
 5. ASM Disk Configuration:
 
-Check added disks: lsblk
+* Add New ASM Disk, In left menu:
 
+Drives
+
+<img width="1730" height="800" alt="image" src="https://github.com/user-attachments/assets/000676c9-d632-46c6-9900-3e03539ab1ad" />
+
+Use NVMe Interface - ON
+
+Use Apple Sparse Image Format - ON
+
+Size - 10GiB
 
 
 
