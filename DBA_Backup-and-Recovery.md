@@ -727,6 +727,83 @@ Use Apple Sparse Image Format - ON
 
 Size - 10GiB
 
+Click Save
+
+Start VM again
+
+** Verify New Disk in Oracle Linux
+
+lsblk
+
+Now you should see a new disk like: -- nvme0n1
+
+If You Enabled NVMe
+
+Disk name may become: /dev/nvme0n1
+
+Switch to root user
+
+Open fdisk on ASM disk
+
+#bash-- fdisk /dev/nvme0n1
+
+Step 3: Create partition
+
+n
+
+p
+
+1
+
+Press Enter for First sector.
+
+Press Enter for Last sector.
+
+Then type: w
+
+Step 4: Verify partition created
+
+lsblk
+
+You should now see: 
+
+nvme0n1
+└─nvme0n1p1
+
+Step 5: Configure ASM disk
+
+oracleasm configure -i
+
+Default user to own the driver interface []: oracle
+
+Default group to own the driver interface []: oinstall
+
+Start Oracle ASM library driver on boot (y/n) [n]: y
+
+Scan for Oracle ASM disks on boot (y/n) [y]: y
+
+Step 6: Initialize ASM
+
+#bash- oracleasm init
+
+Step 7: Create ASM disk
+
+oracleasm createdisk DATA /dev/nvme0n1p1
+
+Step 8: Verify ASM disk
+
+oracleasm listdisks
+
+Output should show:
+
+DATA
+
+Your ASM disk setup will be complete.
+
+6.    Grid Infrastructure Installation
+
+
+
 
 
 
