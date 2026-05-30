@@ -802,6 +802,12 @@ Your ASM disk setup will be complete.
 
 6.    Grid Infrastructure Installation
 
+* After closing the machine start from GRID user
+
+
+
+
+
 
 
 
