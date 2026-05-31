@@ -804,6 +804,16 @@ Your ASM disk setup will be complete.
 
 * After closing the machine start from GRID user
 
+go to cd /u01/app/grid/product/19.0.0/grid_home/ location and do ll
+
+you will able to see 
+
+<img width="1280" height="387" alt="image" src="https://github.com/user-attachments/assets/f5115618-be50-4529-b712-84f29de242b6" />
+
+Now will install grid software
+
+
+
 
 
 
