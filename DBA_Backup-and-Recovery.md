@@ -802,6 +802,13 @@ Your ASM disk setup will be complete.
 
 6.    Grid Infrastructure Installation
 
+Oracle 19c ASM/ Grid software Link   :  
+
+
+https://www.oracle.com/database/technologies/oracle19c-linux-arm64-downloads.html?utm_source=chatgpt.com
+
+Download this and Unzip in location /home/grid/Downloads=== unzip /home/grid/Downloads/LINUX.ARM64_1919000_grid_home.zip
+
 * After closing the machine start from GRID user
 
 go to cd /u01/app/grid/product/19.0.0/grid_home/ location and do ll
@@ -811,6 +818,10 @@ you will able to see
 <img width="1280" height="387" alt="image" src="https://github.com/user-attachments/assets/f5115618-be50-4529-b712-84f29de242b6" />
 
 Now will install grid software
+
+./gridSetup.sh
+
+
 
 
 
