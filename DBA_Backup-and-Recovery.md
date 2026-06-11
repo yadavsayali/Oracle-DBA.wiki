@@ -821,6 +821,12 @@ Now will install grid software
 
 ./gridSetup.sh
 
+Complete all steps and you will get final page like, 
+
+<img width="1630" height="1236" alt="image" src="https://github.com/user-attachments/assets/dc9b383f-8f0c-4545-8eb5-d1c9060566ad" />
+
+
+
 
 
 
