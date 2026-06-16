@@ -1,0 +1,73 @@
+PARAMETER & PASSWORDFILE:
+
+1. Create pfile from spfile to location '/home/oracle/init<sid.ora>'
+
+My sid name is PROD, so created pfile in different location.
+
+<img width="1370" height="242" alt="image" src="https://github.com/user-attachments/assets/7706df25-1995-42d1-8cb8-c0847ab97650" />
+
+2. Create password file with sys password as oracle1
+
+<img width="2854" height="100" alt="image" src="https://github.com/user-attachments/assets/9a9e1135-7fb8-4349-adef-7118704085ab" />
+
+3. Create parameterfile in different location /u01 & start the DB to up and running condition
+
+* At first will create parameter file in /u01 location.
+
+<img width="1416" height="736" alt="image" src="https://github.com/user-attachments/assets/2e395c66-f3b5-4247-894e-05351540c80e" />
+
+Now we start the database with this pfile, its working fine.
+
+<img width="1106" height="484" alt="image" src="https://github.com/user-attachments/assets/aaf8d788-fb0b-4e82-b45b-a7a92109ac56" />
+
+4. How to check all parameters associated with database?
+
+<img width="1686" height="1283" alt="image" src="https://github.com/user-attachments/assets/93880ec5-6720-4fb4-932a-fec082650b6a" />
+
+5 How to change specific parameters with Scope=both/spfile/memory?
+
+6. How to check which parameter files required DB bounce for the changes to get reflected?
+
+<img width="1462" height="831" alt="image" src="https://github.com/user-attachments/assets/3d68a01f-4ac2-48a4-b71b-bdae475fcab6" />
+
+7. How to check which parameter files which can be change dynamically ?
+
+To check which Oracle parameters can be changed dynamically (without restarting the database), query the V$PARAMETER view.
+
+8. How to check which parameter files cannot be changed?
+
+By v$parameter view in column ‘issys_modifiable’ value is showing ‘false’ we cant change DB need to downtime.
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+#PROCESS & SESSION:
+
+1. How to check total/active/inactive session?
+
+By v$session view we can check active and inactive session. 
+
+** Total Session **
+
+<img width="1102" height="357" alt="image" src="https://github.com/user-attachments/assets/fee2c84a-8525-4580-8d5e-a23e198ecedb" />
+
+** Total Active Session **
+
+<img width="1551" height="317" alt="image" src="https://github.com/user-attachments/assets/8f7a4896-4844-486f-9835-0228caa11630" />
+
+** Total inactive session **
+
+<img width="1776" height="305" alt="image" src="https://github.com/user-attachments/assets/10c6f06d-50eb-4915-809a-94f48e7e714f" />
+
+2. How to identify and kill inactive session?
+
+This is the inactive session.
+
+
+
+
+
+
+
+
+
+
