@@ -52,3 +52,11 @@ Step 1: set the environment:
 
 <img width="1411" height="948" alt="image" src="https://github.com/user-attachments/assets/2c35d806-2e6c-4dd8-9647-aed43916e440" />
 
+Open 2nd Terminal as connect from scott/tiger and run command select * from emp;
+
+<img width="1809" height="987" alt="image" src="https://github.com/user-attachments/assets/927e10a9-5bdc-46e3-8006-e00a64aa7249" />
+
+
+
+
+
