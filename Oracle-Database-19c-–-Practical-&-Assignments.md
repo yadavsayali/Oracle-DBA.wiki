@@ -66,6 +66,10 @@ By v$session view we can check active and inactive session.
 
 This is the inactive session.
 
+### ARCHIVELOG:
+
+
+
 
 
 
