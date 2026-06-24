@@ -68,6 +68,45 @@ This is the inactive session.
 
 ### ARCHIVELOG:
 
+1.How to set recovery file destination to '/u01/app/oracle/FRA'
+
+<img width="1573" height="821" alt="image" src="https://github.com/user-attachments/assets/3ed22677-072a-46ff-ad83-8205331ebfa7" />
+
+2.How to set recovery file destination Size to 8900MB
+
+My current recovery file size 10G, have to change it to 8900M
+
+<img width="1398" height="416" alt="image" src="https://github.com/user-attachments/assets/0ce0fa4e-fcc7-4801-a503-28de893b475f" />
+
+3.How to enable and disable archivelog?
+
+<img width="1147" height="329" alt="image" src="https://github.com/user-attachments/assets/3b25912a-cda3-4774-be04-81987badd927" />
+
+*** How to Disable ARCHIVELOG Mode
+
+<img width="1191" height="1093" alt="image" src="https://github.com/user-attachments/assets/009419ef-01aa-4951-87b2-d678af528a97" />
+
+4.How to Check size of archive generation per day
+
+SELECT ROUND(SUM(blocks*block_size)/1024/1024/1024,2) AS "GB Generated"
+FROM v$archived_log
+WHERE trunc(first_time)=trunc(sysdate);
+
+<img width="2854" height="1092" alt="image" src="https://github.com/user-attachments/assets/d193c789-3fd8-4e96-aec7-fa97793225fe" />
+
+5.How to check FRA Usage?
+
+<img width="1719" height="124" alt="image" src="https://github.com/user-attachments/assets/9d2daa40-5188-4117-9c42-0cd659dd22bc" />
+
+<img width="1705" height="552" alt="image" src="https://github.com/user-attachments/assets/e4cf855e-6578-4d7d-a59b-72d70351bc52" />
+
+### DB CREATE/DROP & MULTIPLEXING:
+
+Multiplexing of Controlfile to location '/u02/app/control03.ctl'
+
+
+
+
 
 
 
