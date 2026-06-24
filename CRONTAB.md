@@ -52,9 +52,43 @@ Will check in expdp and will make sure it will empty
 
 <img width="719" height="228" alt="image" src="https://github.com/user-attachments/assets/3f618bdd-a895-4f05-bf11-53a18053590d" />
 
-Now do to terminal 2 
+Now Go to terminal 2 and create directory and grant the read,write permission
 
-<img width="1110" height="628" alt="image" src="https://github.com/user-attachments/assets/b076c374-61e7-4fbd-8141-203e9ea03757" />
+<img width="1109" height="358" alt="image" src="https://github.com/user-attachments/assets/f5b9c1aa-69f1-4b25-ab34-17594c6988da" />
+
+Now will write the script with expbkp.sh
+
+<img width="1940" height="252" alt="image" src="https://github.com/user-attachments/assets/dfe8f2b8-387a-4b86-931f-e92a4f4458d1" />
+
+Give permission to expbkp.sh
+
+<img width="1344" height="618" alt="image" src="https://github.com/user-attachments/assets/abed216f-d3b6-4855-827f-cfa54614f173" />
+
+Now will check whether expbkp.sh is running correctly or not
+
+<img width="2854" height="1240" alt="image" src="https://github.com/user-attachments/assets/d59ca3cf-90fe-4d31-8429-ab990c7e9a8d" />
+
+Now will go to terminal 1 and set the instruction for expbkp.sh in crontab -e
+
+To deactivate first instruction will add only # in left side
+
+<img width="1193" height="213" alt="image" src="https://github.com/user-attachments/assets/249c69fc-a60e-460e-9102-fd1170b7191d" />
+
+We can see the backup
+
+<img width="1291" height="389" alt="image" src="https://github.com/user-attachments/assets/c48bffd0-c78c-4213-9a9b-d19398cdc2e4" />
+ 
+Now will run this file to check whether backup is done properly or not
+
+<img width="2200" height="430" alt="image" src="https://github.com/user-attachments/assets/51b56e5f-7a55-42ae-852d-39df2e40179a" />
+
+
+
+
+
+
+
+
 
 
 
