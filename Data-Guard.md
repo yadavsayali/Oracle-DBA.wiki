@@ -76,6 +76,15 @@ Run commands one by one
 
 <img width="1049" height="220" alt="image" src="https://github.com/user-attachments/assets/78f253b5-7760-4d09-862d-9d43ad2036e8" />
 
+<img width="2545" height="1376" alt="image" src="https://github.com/user-attachments/assets/f3acfd66-a463-45d1-99f3-e4e23c2dd73a" />
+
+now will create group
+
+<img width="2176" height="529" alt="image" src="https://github.com/user-attachments/assets/a61f9ea3-84a9-4e5d-9a7b-5d3cdef3411b" />
+
+<img width="1152" height="560" alt="image" src="https://github.com/user-attachments/assets/0d9e0ab8-5f40-4b4d-a8bb-63bb17ff571d" />
+
+
 
 
 
