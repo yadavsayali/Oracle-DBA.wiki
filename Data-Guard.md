@@ -84,6 +84,56 @@ now will create group
 
 <img width="1152" height="560" alt="image" src="https://github.com/user-attachments/assets/0d9e0ab8-5f40-4b4d-a8bb-63bb17ff571d" />
 
+<img width="2422" height="929" alt="image" src="https://github.com/user-attachments/assets/60e85b05-1cac-491d-b690-6eb96685c9ed" />
+
+<img width="1389" height="439" alt="image" src="https://github.com/user-attachments/assets/0f2686a6-fee6-4452-a020-e97bf5a3266e" />
+
+Now will go to RMAN /TARGET
+
+<img width="1756" height="1282" alt="image" src="https://github.com/user-attachments/assets/458df456-cc04-41f3-973b-362cb6922f40" />
+
+Open the another terminal and go to dbs location and will scp the password file
+
+<img width="2469" height="723" alt="image" src="https://github.com/user-attachments/assets/4ca3d5ea-f2e7-4ee9-bf65-4d31ff75f698" />
+
+*** Primary Machine work is done will go to Standby Machine ***
+
+You will see passwork file from Primary machine
+
+<img width="1405" height="687" alt="image" src="https://github.com/user-attachments/assets/a841ca94-7e4d-468c-81f2-a1865d63d5d6" />
+
+* you will see both password file here
+
+<img width="1369" height="673" alt="image" src="https://github.com/user-attachments/assets/046e1d2a-97fd-48ba-91e4-939a00ba4648" />
+
+Will create Parameter File by vi initprod.ora
+
+<img width="1112" height="118" alt="image" src="https://github.com/user-attachments/assets/465ae8a9-c745-46e2-8072-cc340df8b7f8" />
+ 
+Now we need to create location for control and adump file
+
+<img width="1464" height="235" alt="image" src="https://github.com/user-attachments/assets/8b8ed995-20cc-4cb1-973b-3fa63b623982" />
+
+Will go to sql promt by setting environment and will start as nomount
+
+<img width="881" height="348" alt="image" src="https://github.com/user-attachments/assets/be8c061b-0540-4221-a244-981cf9211a6e" />
+
+Will go to !rman target 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
