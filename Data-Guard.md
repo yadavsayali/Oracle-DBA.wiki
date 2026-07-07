@@ -120,6 +120,89 @@ Will go to sql promt by setting environment and will start as nomount
 
 Will go to !rman target 
 
+<img width="1728" height="1320" alt="image" src="https://github.com/user-attachments/assets/95359208-b19f-4ea1-b140-c5775f2d0e83" />
+
+Now will run the script
+
+ run
+{
+DUPLICATE TARGET DATABASE FOR STANDBY FROM ACTIVE DATABASE
+SPFILE
+PARAMETER_VALUE_CONVERT='orcl','prod'
+SET DB_NAME='orcl'
+SET DB_UNIQUE_NAME='prod'
+SET STANDBY_FILE_MANAGEMENT='AUTO'
+set audit_file_dest ='/u01/app/oracle/admin/prod/adump'
+set db_recovery_file_dest='/u01/app/oracle/fast_recovery_area'
+set fal_server='orcl'
+set control_files='/u01/app/oracle/oradata/ORCL/control01.ctl','/u01/app/oracle/fast_recovery_area/ORCL/control02.ctl'
+NOFILENAMECHECK;
+}
+
+IF EVERYTHING WILL GO FINE YOU WILL GET YOUR DUPLICATE BACKUP LIKE,
+
+<img width="1974" height="843" alt="image" src="https://github.com/user-attachments/assets/b1a0a8e7-cdaa-4faa-ab8e-eb257daa118f" />
+
+** Now will go to SQL promt by writing the exit command
+
+<img width="1539" height="608" alt="image" src="https://github.com/user-attachments/assets/bb271bbb-605e-449e-a2ec-52d754d40a70" />
+
+Run all commands one by one to make open mode on read only
+
+<img width="1516" height="696" alt="image" src="https://github.com/user-attachments/assets/f1db960f-0443-46a6-83cb-a48cb66f527d" />
+
+Now check same with primary machine
+
+<img width="1378" height="357" alt="image" src="https://github.com/user-attachments/assets/878d85e6-5595-4674-ab90-954300a4e495" />
+
+Will check sequence no from both machines
+
+for primary its,
+
+<img width="868" height="282" alt="image" src="https://github.com/user-attachments/assets/4a14d6a4-b954-4b8b-a048-19ad1e788d82" />
+
+for standby its,
+
+<img width="989" height="237" alt="image" src="https://github.com/user-attachments/assets/215f917a-1de3-431f-a50a-4c754f056359" />
+
+Both machines have sequence no 9 now go to primary machine for log switch
+
+Mistakenly i have run alter switch logfile command two times hence system altered 2 times so sequence siz also increased by 2 initially it was 9 now its 11 
+
+<img width="935" height="408" alt="image" src="https://github.com/user-attachments/assets/62a77f3a-007b-46a1-a63d-e40c9de22689" />
+
+Need to chk same from standby machine
+
+<img width="989" height="341" alt="image" src="https://github.com/user-attachments/assets/bc13e246-3ed7-4cfa-bde7-686c50ebdcb3" />
+
+Lets create one table now from primary machines run all commands
+
+<img width="1493" height="1411" alt="image" src="https://github.com/user-attachments/assets/6935075d-f5f1-4ac3-9a63-f3e7154a428e" />
+
+<img width="732" height="363" alt="image" src="https://github.com/user-attachments/assets/9bcae550-b235-464c-b63e-182cdbd89f23" />
+
+Check in Primary machine sequence no is increased by 1 
+
+<img width="926" height="503" alt="image" src="https://github.com/user-attachments/assets/78c06f38-f126-4bac-abb2-eddb13fbb393" />
+
+Now will check from standby its also showing same like primary
+
+<img width="998" height="329" alt="image" src="https://github.com/user-attachments/assets/b25b4881-4052-453f-ad71-7fd5cdd83954" />
+
+Now when we are checking standby machine its giving redo transfer whatever we have done in primary machine
+
+<img width="488" height="474" alt="image" src="https://github.com/user-attachments/assets/51771abe-b509-4ca3-aec1-e9938c4a4422" />
+
+Means whatever will do in primary machine all redo entries will come in standby machine!!!
+
+
+
+
+
+
+
+
+
 
 
 
