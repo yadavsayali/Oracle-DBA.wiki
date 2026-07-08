@@ -1,4 +1,6 @@
-### Crontab is a Linux scheduling utility used to automate repetitive tasks. In Oracle databases, it is commonly used for RMAN backups, archive log cleanup, monitoring scripts, health checks, and export/import jobs, ensuring tasks run automatically at scheduled times.
+
+
+***. Crontab is a Linux scheduling utility used to automate repetitive tasks. In Oracle databases, it is commonly used for RMAN backups, archive log cleanup, monitoring scripts, health checks, and export/import jobs, ensuring tasks run automatically at scheduled times.
 
 <img width="1625" height="694" alt="image" src="https://github.com/user-attachments/assets/2f2a65e3-a8f6-4c09-b304-5304a70a24b4" />
 
