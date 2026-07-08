@@ -1,3 +1,5 @@
+# DAY- 1 DataGuard Setup:
+
 We need to create 2 machines in VM Box for practical
 
 1st is Primary and 2nd is Standby
@@ -194,6 +196,31 @@ Now when we are checking standby machine its giving redo transfer whatever we ha
 <img width="488" height="474" alt="image" src="https://github.com/user-attachments/assets/51771abe-b509-4ca3-aec1-e9938c4a4422" />
 
 Means whatever will do in primary machine all redo entries will come in standby machine!!!
+
+
+## DataGuard DGMGRL:
+
+* First of all start both the machines and start the database normally
+
+* Run lsnrctl command in both machines
+
+<img width="1203" height="283" alt="image" src="https://github.com/user-attachments/assets/da32193d-c9be-4400-a6e2-d9a9089d6058" />
+
+* Now will run tnsping (sid) in both machines
+
+* From Primary
+
+<img width="2544" height="1070" alt="image" src="https://github.com/user-attachments/assets/a270c2ac-8b7b-457b-85a4-7fdcce974a8e" />
+
+* From Standby
+
+<img width="2854" height="1032" alt="image" src="https://github.com/user-attachments/assets/ee1ee105-cdd9-4aae-8995-b8a0db8fd684" />
+
+* In standby machine:
+
+
+
+
 
 
 
