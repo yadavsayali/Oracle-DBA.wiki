@@ -198,7 +198,7 @@ Now when we are checking standby machine its giving redo transfer whatever we ha
 Means whatever will do in primary machine all redo entries will come in standby machine!!!
 
 
-## DataGuard DGMGRL:
+## Day -02 DataGuard DGMGRL:
 
 * First of all start both the machines and start the database normally
 
