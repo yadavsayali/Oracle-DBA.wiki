@@ -216,7 +216,31 @@ Means whatever will do in primary machine all redo entries will come in standby 
 
 <img width="2854" height="1032" alt="image" src="https://github.com/user-attachments/assets/ee1ee105-cdd9-4aae-8995-b8a0db8fd684" />
 
-* In standby machine:
+* Run this command in both machines
+
+<img width="873" height="236" alt="image" src="https://github.com/user-attachments/assets/64ba4aa4-a2b3-4ead-b0c4-497ff61a8229" />
+
+From stndby machine we need to cancel the process if available// if its not there leave as it is
+
+<img width="1235" height="351" alt="image" src="https://github.com/user-attachments/assets/db95d991-fe58-4b1e-a159-8905542024f9" />
+
+* Now in both Machine need to do archive dest null need to run same commands in both machine
+
+<img width="1435" height="400" alt="image" src="https://github.com/user-attachments/assets/641386e5-022d-4569-a14c-9fd4615a4c13" />
+
+* Now check redo log by running same command in both machines: select * from v$logfile;
+
+<img width="1667" height="494" alt="image" src="https://github.com/user-attachments/assets/739e4a26-be58-4888-8406-497f027c5e3b" />
+
+
+
+
+
+
+
+
+
+
 
 
 
