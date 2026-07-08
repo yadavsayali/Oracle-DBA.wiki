@@ -232,6 +232,65 @@ From stndby machine we need to cancel the process if available// if its not ther
 
 <img width="1667" height="494" alt="image" src="https://github.com/user-attachments/assets/739e4a26-be58-4888-8406-497f027c5e3b" />
 
+<img width="2084" height="1024" alt="image" src="https://github.com/user-attachments/assets/f77cdb4f-f7fc-4ef8-9637-427b64e0b839" />
+
+* Open second terminal
+
+*Primary
+
+<img width="1546" height="383" alt="image" src="https://github.com/user-attachments/assets/99bed123-2553-4d51-b542-a41e137e04e2" />
+
+Now just change global_dbname and save
+
+<img width="1815" height="542" alt="image" src="https://github.com/user-attachments/assets/9e4c0a14-d24e-471e-be7c-4fb75622edd2" />
+
+Repeat same for standby machine too
+
+*  Need to set environment in both machines
+
+<img width="1677" height="515" alt="image" src="https://github.com/user-attachments/assets/9e3b28e4-a991-43b3-afef-57045ff42288" />
+
+Need to register the listener 
+
+Primary: 
+
+<img width="1741" height="183" alt="image" src="https://github.com/user-attachments/assets/7f09c1bf-84c1-4f1e-a322-37abdb973616" />
+
+Standby:
+
+<img width="2227" height="219" alt="image" src="https://github.com/user-attachments/assets/2bfbf618-7582-433c-bf48-10e28949cd92" />
+
+Now need to connect with DGMGRL. 
+
+<img width="1246" height="336" alt="image" src="https://github.com/user-attachments/assets/5641bb16-c196-4036-b6e0-bfb046122aa2" />
+
+<img width="1574" height="379" alt="image" src="https://github.com/user-attachments/assets/edc700b4-13d9-4489-b37d-db13a867613b" />
+
+* Now need to configure 
+
+Priamry:
+
+<img width="1451" height="180" alt="image" src="https://github.com/user-attachments/assets/ee366fd6-dbcf-4da9-8a23-c87704565e66" />
+
+<img width="606" height="554" alt="image" src="https://github.com/user-attachments/assets/8da298ea-acb3-4738-a8b7-e3a6f8324491" />
+
+Standby:
+
+<img width="921" height="677" alt="image" src="https://github.com/user-attachments/assets/f4e450df-ef97-4d30-b715-9611771a2a6a" />
+
+** SwitchOver FailOver
+
+<img width="1019" height="1404" alt="image" src="https://github.com/user-attachments/assets/463fa2f3-d937-404d-bd02-505fde7da091" />
+
+
+
+
+
+
+
+
+
+
 
 
 
