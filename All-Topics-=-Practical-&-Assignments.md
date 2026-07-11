@@ -102,7 +102,28 @@ WHERE trunc(first_time)=trunc(sysdate);
 
 ### DB CREATE/DROP & MULTIPLEXING:
 
-Multiplexing of Controlfile to location '/u02/app/control03.ctl'
+1. Multiplexing of Controlfile to location '/u02/app/control03.ctl'
+
+Currently I have only two control files ‘control01’ and ‘control02’.
+
+<img width="1621" height="345" alt="image" src="https://github.com/user-attachments/assets/ac2fd812-8cd2-49b4-93d0-c39d75272962" />
+
+Now we have to set another control another location /u02/app, already we have to create that path and set the control file.
+
+<img width="2854" height="443" alt="image" src="https://github.com/user-attachments/assets/06936e8e-7d81-4d85-a0ab-2a1815813b6a" />
+
+After shutdown just do startup you will be able to see third control file
+
+<img width="1674" height="432" alt="image" src="https://github.com/user-attachments/assets/38c1d6bc-3d8d-4843-9fe5-c565448d36e8" />
+
+2. Multiplexing of Group & Member of Redologfile to different location.
+
+Currently I have three groups and each group has only one member and location also same.
+
+
+
+
+
 
 
 
