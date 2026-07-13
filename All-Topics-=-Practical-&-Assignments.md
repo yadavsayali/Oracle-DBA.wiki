@@ -140,6 +140,16 @@ We cant resize the existing online logs, we have to create another group and pro
 
 1. How to start DB in restricted mode.
 
+* Login as SYSDBA:
+
+* Shutdown database:
+
+* Start database in restricted mode:
+
+<img width="1191" height="339" alt="image" src="https://github.com/user-attachments/assets/0d1a16a0-b20a-4612-b673-87860b3e291f" />
+
+
+
 
 
 
