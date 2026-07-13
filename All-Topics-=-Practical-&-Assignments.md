@@ -148,6 +148,83 @@ We cant resize the existing online logs, we have to create another group and pro
 
 <img width="1191" height="339" alt="image" src="https://github.com/user-attachments/assets/0d1a16a0-b20a-4612-b673-87860b3e291f" />
 
+Now only users having RESTRICTED SESSION privilege can connect.
+
+* Verify restricted mode:
+
+<img width="662" height="262" alt="image" src="https://github.com/user-attachments/assets/afe94f66-7d67-4a7b-927d-d9db22c1daa6" />
+
+Allow normal users again:
+
+Disable restricted mode:
+
+<img width="846" height="464" alt="image" src="https://github.com/user-attachments/assets/ba7a0012-8860-4fc5-ab0f-9043897d04a5" />
+
+2. How to bring DB to no restricted mode.
+
+As my db currently running as restricted mode.
+
+Query: alter system disable restricted session;
+
+<img width="888" height="375" alt="image" src="https://github.com/user-attachments/assets/78116c1c-9845-42dd-8976-53f5509ffaef" />
+
+<img width="807" height="523" alt="image" src="https://github.com/user-attachments/assets/db39855c-86be-4b63-acea-70bd5f4f0232" />
+
+## Listener & TNSnames:
+
+1. Create listener with port 1721 via netmgr.
+
+<img width="1467" height="199" alt="image" src="https://github.com/user-attachments/assets/6a65760c-f9eb-45fe-b5f0-d74802576430" />
+
+*. Oracle Net Configuration
+        |
+        └── Local
+             |
+             └── Listeners
+
+*. Right-click Listeners
+
+*. Select:  Create
+
+*.Give listener name: Lsnr
+
+Click OK.
+
+*.Configure Listener Address
+
+*. Protocol : TCP
+Host     : primary
+Port     : 1721
+
+*.Add Database Service
+
+Global Database Name : ORCL
+SID                  : ORCL
+Oracle Home          : /u01/app/oracle/product/19.0.0/dbhome_1
+
+*. Save Configuration - File → Save Network Configuration
+
+Exit netmgr and run:
+
+<img width="1676" height="516" alt="image" src="https://github.com/user-attachments/assets/a5f7e798-c7a8-4914-acc3-7300b73fe029" />
+
+2.Create TNSnames file with manual method.
+
+For manually create tnsnames we have go tns location $ORACLE_HOME/network/admin location have to open the file by vi editor and inserted the details.
+
+3. Perform DB connectivity using service name:
+
+  -> When Listener is down.
+
+  -> When Listener is up.
+
+Ans: 
+
+
+
+
+
+
 
 
 
