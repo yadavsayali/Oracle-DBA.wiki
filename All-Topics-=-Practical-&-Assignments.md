@@ -120,6 +120,28 @@ After shutdown just do startup you will be able to see third control file
 
 Currently I have three groups and each group has only one member and location also same.
 
+SELECT group#, member FROM v$logfile ORDER BY group#;
+
+<img width="1349" height="275" alt="image" src="https://github.com/user-attachments/assets/930a039a-807e-4804-8179-75a3c07e995d" />
+
+Now I will create another one member for group 1 in different location. Inside /u02/app created.
+
+Now showing for group 1 two members two different logfile location.
+
+<img width="1358" height="145" alt="image" src="https://github.com/user-attachments/assets/229e1ad0-6499-4b5b-a0a5-6abb335a308c" />
+
+<img width="1279" height="368" alt="image" src="https://github.com/user-attachments/assets/fa0fe50d-9ce8-4c53-904c-9dcd2b188e1e" />
+
+3. How to resize relogfile (say from 50MB to 100MB)
+
+We cant resize the existing online logs, we have to create another group and provide the size accordingly like current size is for each group 200MB if we want to size 300MB the have to create another group 4.
+
+## Startup & Shutdown Stages:
+
+1. How to start DB in restricted mode.
+
+
+
 
 
 
