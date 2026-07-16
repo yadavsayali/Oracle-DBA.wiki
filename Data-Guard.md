@@ -51,13 +51,13 @@ Now both machines having both tns ORCLS and orcl
 
 Will run lsnrctl start command in standby
 
-<img width="1895" height="1218" alt="image" src="https://github.com/user-attachments/assets/825e74f9-3a51-4b53-9e0a-db4bd8a8bcbc" />
+<img width="1881" height="1157" alt="image" src="https://github.com/user-attachments/assets/c425c2f9-bb47-4695-a85f-56b46b6b018a" />
 
-Will do tnsping prod and orcl from standby machine
+Will do tnsping ORCLS and orcl from standby machine
 
-<img width="2854" height="1030" alt="image" src="https://github.com/user-attachments/assets/671c7f2d-f15e-4376-bf35-dcc7341e0c2b" />
+<img width="2545" height="1053" alt="image" src="https://github.com/user-attachments/assets/84551d7a-a452-4115-b50a-0e39bc99788c" />
 
- Will do same ping from primary machine
+Will do same ping from primary machine
 
 Means Network part is finished here
 
