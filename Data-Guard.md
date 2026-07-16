@@ -283,6 +283,25 @@ Standby:
 <img width="1019" height="1404" alt="image" src="https://github.com/user-attachments/assets/463fa2f3-d937-404d-bd02-505fde7da091" />
 
 
+## Day -3 - Maximum Performance:
+
+* Open both Machines - Primary and Standby
+
+* Run Command 
+
+<img width="1921" height="1480" alt="image" src="https://github.com/user-attachments/assets/98fd3bee-7534-4964-9e74-53ce2d37f5c1" />
+
+* Now go in Primary:
+
+<img width="1500" height="980" alt="image" src="https://github.com/user-attachments/assets/44d440b0-a83b-44bc-94bf-6cb588552797" />
+
+* In Standby:
+
+<img width="1514" height="906" alt="image" src="https://github.com/user-attachments/assets/3276769a-9e00-4c25-b116-943498a0efc5" />
+
+
+
+
 
 
 
