@@ -40,17 +40,14 @@ Add host name
 
 Will keep this page as it is and will go standby machine
 
-<img width="1555" height="1188" alt="image" src="https://github.com/user-attachments/assets/8fc8b824-fde1-4a7b-89e8-e6efe908bafd" />
-
-<img width="1503" height="1216" alt="image" src="https://github.com/user-attachments/assets/e6e7b2de-d7a1-4c7c-8c51-9b2d11bd43b1" />
 
 IN STANDBY WE CREATED BOTH TNS
 
-<img width="1654" height="1206" alt="image" src="https://github.com/user-attachments/assets/f6e60474-293e-48d1-87dc-7648d09ac78f" />
+<img width="1423" height="720" alt="image" src="https://github.com/user-attachments/assets/b0d3f82b-4e00-43b6-8b91-b0f17565c4c4" />
 
-Will go to primary and will configure prod tns also
+Will go to primary and will configure ORCLS tns also
 
-Now both machines having both tns prod and orcl
+Now both machines having both tns ORCLS and orcl
 
 Will run lsnrctl start command in standby
 
