@@ -51,21 +51,21 @@ Now both machines having both tns ORCLS and orcl
 
 Will run lsnrctl start command in standby
 
-<img width="1881" height="1157" alt="image" src="https://github.com/user-attachments/assets/c425c2f9-bb47-4695-a85f-56b46b6b018a" />
+<img width="1713" height="1130" alt="image" src="https://github.com/user-attachments/assets/bfb2fbc1-28c2-409e-957b-04f84fcdffca" />
 
-Will do tnsping ORCLS and orcl from standby machine
+Will do tnsping PROD and PRODS from PRIMARY machine
 
-<img width="2545" height="1053" alt="image" src="https://github.com/user-attachments/assets/84551d7a-a452-4115-b50a-0e39bc99788c" />
+<img width="2324" height="787" alt="image" src="https://github.com/user-attachments/assets/8d16102c-f7fa-4da5-967a-fc46df88b211" />
 
-Will do same ping from primary machine
+Will do same ping from STANDBY machine
 
-Means Network part is finished here
+Means Network part is finished here. 
 
 Time to move into Database
 
 Will go in Primary machine and will set the Environment
 
-<img width="1294" height="844" alt="image" src="https://github.com/user-attachments/assets/abdea787-30e3-4396-a9dc-03762f7fcc3f" />
+<img width="1372" height="589" alt="image" src="https://github.com/user-attachments/assets/23b4fa98-9cd9-474f-b1d1-cf8d80f5051c" />
 
 Its time to refer EXCEL SHEET 
 
@@ -73,37 +73,31 @@ Its time to refer EXCEL SHEET
 
 Run commands one by one
 
-<img width="1049" height="220" alt="image" src="https://github.com/user-attachments/assets/78f253b5-7760-4d09-862d-9d43ad2036e8" />
-
-<img width="2545" height="1376" alt="image" src="https://github.com/user-attachments/assets/f3acfd66-a463-45d1-99f3-e4e23c2dd73a" />
+<img width="1305" height="711" alt="image" src="https://github.com/user-attachments/assets/1a1c7a73-2722-4604-82cc-d7978125b883" />
 
 now will create group
 
-<img width="2176" height="529" alt="image" src="https://github.com/user-attachments/assets/a61f9ea3-84a9-4e5d-9a7b-5d3cdef3411b" />
+<img width="2547" height="1032" alt="image" src="https://github.com/user-attachments/assets/71984992-29a7-424f-abd7-73bea1a76b95" />
 
-<img width="1152" height="560" alt="image" src="https://github.com/user-attachments/assets/0d9e0ab8-5f40-4b4d-a8bb-63bb17ff571d" />
+<img width="2475" height="1239" alt="image" src="https://github.com/user-attachments/assets/0e9e49e3-e7bf-4127-a98f-d9feb9a94cf5" />
 
-<img width="2422" height="929" alt="image" src="https://github.com/user-attachments/assets/60e85b05-1cac-491d-b690-6eb96685c9ed" />
-
-<img width="1389" height="439" alt="image" src="https://github.com/user-attachments/assets/0f2686a6-fee6-4452-a020-e97bf5a3266e" />
+<img width="1409" height="1111" alt="image" src="https://github.com/user-attachments/assets/990c5192-7894-4b6e-964f-65f5ecb268b9" />
 
 Now will go to RMAN /TARGET
 
-<img width="1756" height="1282" alt="image" src="https://github.com/user-attachments/assets/458df456-cc04-41f3-973b-362cb6922f40" />
+<img width="1452" height="325" alt="image" src="https://github.com/user-attachments/assets/9635c10e-6a4f-481a-8b37-968ce001dc25" />
 
 Open the another terminal and go to dbs location and will scp the password file
 
-<img width="2469" height="723" alt="image" src="https://github.com/user-attachments/assets/4ca3d5ea-f2e7-4ee9-bf65-4d31ff75f698" />
+<img width="2458" height="138" alt="image" src="https://github.com/user-attachments/assets/80103fd2-90e4-4ed5-b747-e1b7b5676982" />
 
 *** Primary Machine work is done will go to Standby Machine ***
 
-You will see passwork file from Primary machine
-
-<img width="1405" height="687" alt="image" src="https://github.com/user-attachments/assets/a841ca94-7e4d-468c-81f2-a1865d63d5d6" />
+You will see password file from Primary machine
 
 * you will see both password file here
 
-<img width="1369" height="673" alt="image" src="https://github.com/user-attachments/assets/046e1d2a-97fd-48ba-91e4-939a00ba4648" />
+<img width="1281" height="592" alt="image" src="https://github.com/user-attachments/assets/7d6d29b1-2fd1-4f47-96a3-30c054c3d36c" />
 
 Will create Parameter File by vi initprod.ora
 
