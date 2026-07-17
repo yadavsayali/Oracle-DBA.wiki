@@ -18,36 +18,25 @@ Now network is set for both machines
 
 * In Primary machine will go to netmgr
 
-<img width="1567" height="991" alt="image" src="https://github.com/user-attachments/assets/cb98a107-6d51-4595-bd67-d85d8ad30fc9" />
-
 Will keep name as LISTENER
-
-<img width="1446" height="1146" alt="image" src="https://github.com/user-attachments/assets/a98c489b-c137-43e5-8672-3c4a795b62da" />
 
 Will add address of Primary which is 192.168.56.22 and will keep port as it is
 
 Then will go to add database and will update the database
 
-<img width="1503" height="1257" alt="image" src="https://github.com/user-attachments/assets/10a5ab46-14d2-4d57-9313-c2b48924d341" />
-
 Will create TNS also, will go to service naming
 
-Net service name: orcl
+Net service name: prod
 
 Add host name
 
-<img width="1355" height="800" alt="image" src="https://github.com/user-attachments/assets/f6a07eee-bb7b-493a-942a-df6f65943ec9" />
+<img width="1495" height="1003" alt="image" src="https://github.com/user-attachments/assets/94d2be37-00dd-4c44-8e6b-e8d9b37a86fa" />
 
-Will keep this page as it is and will go standby machine
 
 
 IN STANDBY WE CREATED BOTH TNS
 
-<img width="1423" height="720" alt="image" src="https://github.com/user-attachments/assets/b0d3f82b-4e00-43b6-8b91-b0f17565c4c4" />
-
-Will go to primary and will configure ORCLS tns also
-
-Now both machines having both tns ORCLS and orcl
+Now both machines having both tns prod and prods
 
 Will run lsnrctl start command in standby
 
