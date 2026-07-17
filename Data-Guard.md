@@ -105,15 +105,15 @@ Will create Parameter File by vi initprod.ora
  
 Now we need to create location for control and adump file
 
-<img width="1464" height="235" alt="image" src="https://github.com/user-attachments/assets/8b8ed995-20cc-4cb1-973b-3fa63b623982" />
+<img width="1380" height="314" alt="image" src="https://github.com/user-attachments/assets/34cec189-c10a-4103-81a4-8f71f3bed09c" />
 
 Will go to sql promt by setting environment and will start as nomount
 
-<img width="881" height="348" alt="image" src="https://github.com/user-attachments/assets/be8c061b-0540-4221-a244-981cf9211a6e" />
+<img width="1118" height="315" alt="image" src="https://github.com/user-attachments/assets/d1f1d937-5ad6-489d-b5a7-59df18b1cc32" />
 
 Will go to !rman target 
 
-<img width="1728" height="1320" alt="image" src="https://github.com/user-attachments/assets/95359208-b19f-4ea1-b140-c5775f2d0e83" />
+<img width="1454" height="408" alt="image" src="https://github.com/user-attachments/assets/3575072f-ae2a-4ab3-b951-f00e7aa7b18e" />
 
 Now will run the script
 
@@ -121,20 +121,20 @@ Now will run the script
 {
 DUPLICATE TARGET DATABASE FOR STANDBY FROM ACTIVE DATABASE
 SPFILE
-PARAMETER_VALUE_CONVERT='orcl','prod'
-SET DB_NAME='orcl'
-SET DB_UNIQUE_NAME='prod'
+PARAMETER_VALUE_CONVERT='prod','prods'
+SET DB_NAME='prod'
+SET DB_UNIQUE_NAME='prods'
 SET STANDBY_FILE_MANAGEMENT='AUTO'
-set audit_file_dest ='/u01/app/oracle/admin/prod/adump'
+set audit_file_dest ='/u01/app/oracle/admin/prods/adump'
 set db_recovery_file_dest='/u01/app/oracle/fast_recovery_area'
-set fal_server='orcl'
-set control_files='/u01/app/oracle/oradata/ORCL/control01.ctl','/u01/app/oracle/fast_recovery_area/ORCL/control02.ctl'
+set fal_server='prod'
+set control_files='/u01/app/oracle/oradata/prod/control01.ctl','/u01/app/oracle/fast_recovery_area/prod/control02.ctl'
 NOFILENAMECHECK;
 }
 
 IF EVERYTHING WILL GO FINE YOU WILL GET YOUR DUPLICATE BACKUP LIKE,
 
-<img width="1974" height="843" alt="image" src="https://github.com/user-attachments/assets/b1a0a8e7-cdaa-4faa-ab8e-eb257daa118f" />
+<img width="1767" height="1413" alt="image" src="https://github.com/user-attachments/assets/49171d16-ad91-4092-957a-851ce8bbb5af" />
 
 ** Now will go to SQL promt by writing the exit command
 
