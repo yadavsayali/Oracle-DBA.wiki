@@ -210,15 +210,15 @@ From stndby machine we need to cancel the process if available// if its not ther
 
 * Now check redo log by running same command in both machines: select * from v$logfile;
 
-<img width="1667" height="494" alt="image" src="https://github.com/user-attachments/assets/739e4a26-be58-4888-8406-497f027c5e3b" />
+<img width="1761" height="497" alt="image" src="https://github.com/user-attachments/assets/90ec07a4-be5c-4216-a9d9-fdcfa64bc66e" />
 
-<img width="2084" height="1024" alt="image" src="https://github.com/user-attachments/assets/f77cdb4f-f7fc-4ef8-9637-427b64e0b839" />
+<img width="1801" height="927" alt="image" src="https://github.com/user-attachments/assets/d74bdfca-0748-499c-a00d-aeea21628539" />
 
 * Open second terminal
 
 *Primary
 
-<img width="1546" height="383" alt="image" src="https://github.com/user-attachments/assets/99bed123-2553-4d51-b542-a41e137e04e2" />
+<img width="1426" height="305" alt="image" src="https://github.com/user-attachments/assets/197c3330-a9d2-42eb-9931-18ab5d166ed1" />
 
 Now just change global_dbname and save
 
@@ -228,17 +228,17 @@ Repeat same for standby machine too
 
 *  Need to set environment in both machines
 
-<img width="1677" height="515" alt="image" src="https://github.com/user-attachments/assets/9e3b28e4-a991-43b3-afef-57045ff42288" />
+<img width="1618" height="412" alt="image" src="https://github.com/user-attachments/assets/49919379-a256-4dd9-9257-2ba2c2ac40de" />
 
 Need to register the listener 
 
 Primary: 
 
-<img width="1741" height="183" alt="image" src="https://github.com/user-attachments/assets/7f09c1bf-84c1-4f1e-a322-37abdb973616" />
+<img width="1967" height="207" alt="image" src="https://github.com/user-attachments/assets/87963c7d-025d-455f-ada8-13ab0d95a5f9" />
 
 Standby:
 
-<img width="2227" height="219" alt="image" src="https://github.com/user-attachments/assets/2bfbf618-7582-433c-bf48-10e28949cd92" />
+<img width="1950" height="199" alt="image" src="https://github.com/user-attachments/assets/4c0b6d98-cc8c-47ac-bfe8-11a778303672" />
 
 Now need to connect with DGMGRL. 
 
