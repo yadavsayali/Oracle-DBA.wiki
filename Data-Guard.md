@@ -242,21 +242,22 @@ Standby:
 
 Now need to connect with DGMGRL. 
 
-<img width="1246" height="336" alt="image" src="https://github.com/user-attachments/assets/5641bb16-c196-4036-b6e0-bfb046122aa2" />
+<img width="1516" height="356" alt="image" src="https://github.com/user-attachments/assets/c833c1dc-63f8-44dc-b72d-172b891101e6" />
 
-<img width="1574" height="379" alt="image" src="https://github.com/user-attachments/assets/edc700b4-13d9-4489-b37d-db13a867613b" />
+<img width="1431" height="373" alt="image" src="https://github.com/user-attachments/assets/698362b9-b90e-44f5-8f0a-7e9d1d682a26" />
 
 * Now need to configure 
 
 Priamry:
 
-<img width="1451" height="180" alt="image" src="https://github.com/user-attachments/assets/ee366fd6-dbcf-4da9-8a23-c87704565e66" />
+<img width="1647" height="213" alt="image" src="https://github.com/user-attachments/assets/db3b24ca-b49a-4051-9f0e-359d81674322" />
 
-<img width="606" height="554" alt="image" src="https://github.com/user-attachments/assets/8da298ea-acb3-4738-a8b7-e3a6f8324491" />
+<img width="786" height="580" alt="image" src="https://github.com/user-attachments/assets/5350040d-dde8-42dc-86d1-da479c7f6443" />
+
 
 Standby:
 
-<img width="921" height="677" alt="image" src="https://github.com/user-attachments/assets/f4e450df-ef97-4d30-b715-9611771a2a6a" />
+<img width="1320" height="663" alt="image" src="https://github.com/user-attachments/assets/df748238-ae59-4aec-a0bf-2514b1af0610" />
 
 ** SwitchOver FailOver
 
