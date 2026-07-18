@@ -260,7 +260,10 @@ Standby:
 
 ** SwitchOver FailOver
 
-<img width="1019" height="1404" alt="image" src="https://github.com/user-attachments/assets/463fa2f3-d937-404d-bd02-505fde7da091" />
+<img width="2636" height="1473" alt="image" src="https://github.com/user-attachments/assets/0ebf1b60-3ee0-484d-9cfc-ffa8816c44f1" />
+
+<img width="685" height="486" alt="image" src="https://github.com/user-attachments/assets/419418f4-e77e-4522-9e07-9525439715ee" />
+
 
 
 ## Day -3 - Maximum Performance:
