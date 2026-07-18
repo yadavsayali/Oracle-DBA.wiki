@@ -271,18 +271,35 @@ Standby:
 
 * Open both Machines - Primary and Standby
 
+* Run Command in both machines
 
-* Run Command 
-
-<img width="1921" height="1480" alt="image" src="https://github.com/user-attachments/assets/98fd3bee-7534-4964-9e74-53ce2d37f5c1" />
+<img width="1735" height="1285" alt="image" src="https://github.com/user-attachments/assets/485e27ee-0365-4a5a-822b-e978ca7b71a8" />
 
 * Now go in Primary:
 
-<img width="1500" height="980" alt="image" src="https://github.com/user-attachments/assets/44d440b0-a83b-44bc-94bf-6cb588552797" />
+<img width="1491" height="879" alt="image" src="https://github.com/user-attachments/assets/e202f703-b96d-49d7-bec5-c25417a27b48" />
 
 * In Standby:
 
-<img width="1514" height="906" alt="image" src="https://github.com/user-attachments/assets/3276769a-9e00-4c25-b116-943498a0efc5" />
+<img width="1443" height="955" alt="image" src="https://github.com/user-attachments/assets/b5eb09a9-42af-49fe-9226-d929d91e50ba" />
+
+From Standby:
+
+<img width="1226" height="715" alt="image" src="https://github.com/user-attachments/assets/f5f8bd97-10a6-4d09-bedb-a847557017a2" />
+
+From Primary:
+
+<img width="1232" height="696" alt="image" src="https://github.com/user-attachments/assets/7021f819-7935-4827-a236-6bd89a2c29b3" />
+
+Now for Protection Mode:
+
+From Primary:
+
+<img width="1211" height="630" alt="image" src="https://github.com/user-attachments/assets/2216fc39-1f7b-4e60-9edf-76dcd899344a" />
+
+From Standby:
+
+<img width="1191" height="615" alt="image" src="https://github.com/user-attachments/assets/24cf4143-e69c-4005-be1c-e76c4b8390aa" />
 
 
 
