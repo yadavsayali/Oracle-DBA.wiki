@@ -267,7 +267,7 @@ Standby:
 
 
 
-## Day -3 - Maximum Performance:
+## Day -3 - Maxavailabity MaxProtection Mode
 
 * Open both Machines - Primary and Standby
 
