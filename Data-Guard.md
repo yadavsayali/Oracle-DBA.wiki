@@ -190,11 +190,11 @@ Means whatever will do in primary machine all redo entries will come in standby 
 
 * From Primary
 
-<img width="2544" height="1070" alt="image" src="https://github.com/user-attachments/assets/a270c2ac-8b7b-457b-85a4-7fdcce974a8e" />
+<<img width="2546" height="940" alt="image" src="https://github.com/user-attachments/assets/ccb4d36c-7ddf-4ce2-b2f0-1ceb7bfc4427" />
 
 * From Standby
 
-<img width="2854" height="1032" alt="image" src="https://github.com/user-attachments/assets/ee1ee105-cdd9-4aae-8995-b8a0db8fd684" />
+<img width="2538" height="984" alt="image" src="https://github.com/user-attachments/assets/003c94c4-ba5b-4ad6-8112-003349ef662c" />
 
 * Run this command in both machines
 
