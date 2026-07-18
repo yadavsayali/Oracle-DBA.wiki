@@ -271,6 +271,7 @@ Standby:
 
 * Open both Machines - Primary and Standby
 
+
 * Run Command 
 
 <img width="1921" height="1480" alt="image" src="https://github.com/user-attachments/assets/98fd3bee-7534-4964-9e74-53ce2d37f5c1" />
