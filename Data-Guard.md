@@ -222,7 +222,7 @@ From stndby machine we need to cancel the process if available// if its not ther
 
 Now just change global_dbname and save
 
-<img width="1815" height="542" alt="image" src="https://github.com/user-attachments/assets/9e4c0a14-d24e-471e-be7c-4fb75622edd2" />
+<img width="1999" height="792" alt="image" src="https://github.com/user-attachments/assets/9d23e779-94d7-4438-aeb9-59a687d6519b" />
 
 Repeat same for standby machine too
 
