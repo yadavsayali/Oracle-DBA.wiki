@@ -2,7 +2,7 @@ Step 1: Create new Database by going through bin location
 
 * Every step is same just change this one
 
-<img width="1584" height="1205" alt="image" src="https://github.com/user-attachments/assets/6d80fa97-a409-495f-b762-e9b92e2a8024" />
+<img width="1600" height="1014" alt="image" src="https://github.com/user-attachments/assets/4c29362b-e682-4075-84d9-5a2e349e74ee" />
 
 <img width="1603" height="1200" alt="image" src="https://github.com/user-attachments/assets/3e353440-bc22-4c6a-9f8a-7c4ddf5ead1c" />
 
