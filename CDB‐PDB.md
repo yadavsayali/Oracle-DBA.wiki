@@ -20,13 +20,14 @@ NOW WILL GO TO PLUGGABLE DATABASE
 
 NOW WILL GO TO CONTAINER
 
-<img width="1367" height="1193" alt="image" src="https://github.com/user-attachments/assets/35a01278-8f77-4807-9b31-c05c63b47e1f" />
+<img width="1243" height="1241" alt="image" src="https://github.com/user-attachments/assets/9ea8ea96-93ad-485d-ad37-c305c2f55801" />
 
-<img width="1894" height="899" alt="image" src="https://github.com/user-attachments/assets/5d4ed175-e57a-481f-aacc-6fd67ad7ea3e" />
+<img width="1380" height="1185" alt="image" src="https://github.com/user-attachments/assets/12c6d268-4341-4393-8fd5-580984baa533" />
 
-<img width="1269" height="847" alt="image" src="https://github.com/user-attachments/assets/2e3ecd13-6b0d-4137-ab6f-6c98a5098bd2" />
+<img width="1887" height="1200" alt="image" src="https://github.com/user-attachments/assets/410da740-7815-4a28-9778-a86dcdff829a" />
 
-<img width="1887" height="342" alt="image" src="https://github.com/user-attachments/assets/149e5bd6-30d8-44b4-be60-0d9774b39d4d" />
+<img width="1866" height="880" alt="image" src="https://github.com/user-attachments/assets/ac66b5ff-b88a-4531-aac2-6c153adca2de" />
+
 
 * How to create pluggable database
 
