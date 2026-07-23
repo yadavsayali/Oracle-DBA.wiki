@@ -35,9 +35,61 @@ Need to create directory under container:
 
 Will go here
 
-<img width="1446" height="562" alt="image" src="https://github.com/user-attachments/assets/9e0310db-72fb-4be8-8ace-648b9665098f" />
+<img width="1272" height="610" alt="image" src="https://github.com/user-attachments/assets/10abfa7d-ef35-4d76-bdd3-2ceb64c91356" />
 
 Now will go to container 
+
+<img width="2549" height="518" alt="image" src="https://github.com/user-attachments/assets/6189ce5e-a01f-4f7a-a33e-87040cbce13d" />
+
+<img width="1207" height="779" alt="image" src="https://github.com/user-attachments/assets/fee8888f-61e8-4dca-a3d9-aeff8b8232e5" />
+
+<img width="1198" height="461" alt="image" src="https://github.com/user-attachments/assets/0e903545-d123-49e2-865d-6ee405958eb1" />
+
+Will configure with Database:
+
+<img width="1167" height="324" alt="image" src="https://github.com/user-attachments/assets/a612a522-fe2d-46cb-83ed-3d86bfc1ebd5" />
+
+
+# Backup:
+
+<img width="1178" height="418" alt="image" src="https://github.com/user-attachments/assets/a4310780-9dd2-49ae-9497-eec45109b875" />
+
+* Now Start the listener by !lsnrctl start;
+
+<img width="978" height="914" alt="image" src="https://github.com/user-attachments/assets/be09ccb1-5304-45a4-9ec7-10c71333488f" />
+
+<img width="856" height="322" alt="image" src="https://github.com/user-attachments/assets/6e10a3e2-cd2d-42c0-9250-0d870e118ac5" />
+
+<img width="1951" height="1111" alt="image" src="https://github.com/user-attachments/assets/835451e0-55f8-426a-8cf4-e0454e023764" />
+
+Now will add New User Also
+
+<img width="982" height="294" alt="image" src="https://github.com/user-attachments/assets/1b26cf10-2f38-4a59-a684-3783d605a264" />
+
+<img width="936" height="131" alt="image" src="https://github.com/user-attachments/assets/1ffb5eab-c63f-4d2b-8b71-2a7f12500222" />
+
+<img width="630" height="188" alt="image" src="https://github.com/user-attachments/assets/8cb2ce67-8bfe-4a55-8f78-fc4315fc3391" />
+
+<img width="787" height="132" alt="image" src="https://github.com/user-attachments/assets/be803288-3b64-4f32-ba47-1ee33c7ada5b" />
+
+<img width="738" height="1122" alt="image" src="https://github.com/user-attachments/assets/ff0812ba-b566-4d3c-867a-983910353d91" />
+
+<img width="943" height="254" alt="image" src="https://github.com/user-attachments/assets/5a2e69cf-deb5-4317-af06-ca39f6616c8f" />
+
+* NOW WILL TAKE BACKUP FOR CDB,PDBSEED,PDB,PDB1:
+
+<img width="1781" height="799" alt="image" src="https://github.com/user-attachments/assets/ee68946e-b8f2-476a-bf8b-e0fb26331dfe" />
+
+<img width="2560" height="1237" alt="image" src="https://github.com/user-attachments/assets/f17fdb0d-471f-41f3-81fc-53410011fa6e" />
+
+* PDB Backup:
+
+<img width="2527" height="813" alt="image" src="https://github.com/user-attachments/assets/380bd5a2-997d-490b-b85b-bce826ccebbb" />
+
+* Tablespace backup;
+
+
+
 
 
 
