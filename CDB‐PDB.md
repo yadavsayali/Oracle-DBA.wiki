@@ -16,9 +16,7 @@ Now go to the terminal check whether cdp is created or not by cat /etc/oratab
 
 NOW WILL GO TO PLUGGABLE DATABASE
 
-<img width="1216" height="341" alt="image" src="https://github.com/user-attachments/assets/8aaf9a91-5d35-4976-b87d-64e7ce112cb8" />
-
-<img width="1132" height="588" alt="image" src="https://github.com/user-attachments/assets/f555c823-5190-4471-982d-5d8a9e9ad267" />
+<img width="1224" height="910" alt="image" src="https://github.com/user-attachments/assets/a662c5cb-8525-4f4c-9646-521d4c95290e" />
 
 NOW WILL GO TO CONTAINER
 
