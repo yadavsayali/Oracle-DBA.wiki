@@ -6,7 +6,7 @@ Step 1: Create new Database by going through bin location
 
 <img width="1603" height="1200" alt="image" src="https://github.com/user-attachments/assets/3e353440-bc22-4c6a-9f8a-7c4ddf5ead1c" />
 
-<img width="1613" height="1205" alt="image" src="https://github.com/user-attachments/assets/c90cd56f-d023-4eec-a034-5b3b715aba7c" />
+<img width="1597" height="938" alt="image" src="https://github.com/user-attachments/assets/a2cdebfb-9029-41ba-b161-180743a48ae0" />
 
 Now go to the terminal check whether cdp is created or not by cat /etc/oratab
 
