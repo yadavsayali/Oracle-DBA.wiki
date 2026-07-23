@@ -30,5 +30,19 @@ NOW WILL GO TO CONTAINER
 
 <img width="1269" height="847" alt="image" src="https://github.com/user-attachments/assets/2e3ecd13-6b0d-4137-ab6f-6c98a5098bd2" />
 
+<img width="1887" height="342" alt="image" src="https://github.com/user-attachments/assets/149e5bd6-30d8-44b4-be60-0d9774b39d4d" />
+
+* How to create pluggable database
+
+Need to create directory under container:
+
+Will go here
+
+<img width="1446" height="562" alt="image" src="https://github.com/user-attachments/assets/9e0310db-72fb-4be8-8ace-648b9665098f" />
+
+Now will go to container 
+
+
+
 
 
