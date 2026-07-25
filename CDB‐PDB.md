@@ -88,6 +88,20 @@ Now will add New User Also
 
 * Tablespace backup;
 
+<img width="2166" height="628" alt="image" src="https://github.com/user-attachments/assets/3319055b-c084-4d10-9995-3bf46065ad14" />
+
+* Datafile Backup:
+
+<img width="2560" height="605" alt="image" src="https://github.com/user-attachments/assets/67d3a486-83cc-4f02-89e7-fe028456edd1" />
+
+**** Logical Backup ***
+
+<img width="967" height="246" alt="image" src="https://github.com/user-attachments/assets/3e549ae3-19d8-4f3b-8ab9-f505cda7bc71" />
+
+* Will create one schema:
+
+
+
 
 
 
