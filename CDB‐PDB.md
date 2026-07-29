@@ -100,6 +100,24 @@ Now will add New User Also
 
 * Will create one schema:
 
+<img width="1151" height="57" alt="image" src="https://github.com/user-attachments/assets/44139bf5-34dc-4fb0-b2c1-a40225871202" />
+
+<img width="979" height="564" alt="image" src="https://github.com/user-attachments/assets/f0cab31f-b52e-43ca-a6fd-4f7fa25717f0" />
+
+* Now will go to another terminal to create new physical and logical directory
+
+<img width="1143" height="483" alt="image" src="https://github.com/user-attachments/assets/55efdca7-60f1-430f-b31d-ebf73efedb9c" />
+
+<img width="766" height="362" alt="image" src="https://github.com/user-attachments/assets/d8169a0a-e12f-4889-abe3-e4c796e2dc44" />
+
+Now will take logical backup:
+
+<img width="1666" height="679" alt="image" src="https://github.com/user-attachments/assets/2813063f-1183-422c-b360-dd86a5d826ef" />
+
+
+
+
+
 
 
 
