@@ -114,6 +114,33 @@ Now will take logical backup:
 
 <img width="1666" height="679" alt="image" src="https://github.com/user-attachments/assets/2813063f-1183-422c-b360-dd86a5d826ef" />
 
+## Unplug And Plug:
+
+Will first check how many container database is available
+
+<img width="1335" height="1096" alt="image" src="https://github.com/user-attachments/assets/31316ed3-8871-47f3-8ad7-fc91bd798c83" />
+
+Will unplug PDB
+
+<img width="1202" height="856" alt="image" src="https://github.com/user-attachments/assets/329a3b49-fba2-4350-a851-8ed17ac44df2" />
+
+Now will plug it again
+
+<img width="2560" height="1397" alt="image" src="https://github.com/user-attachments/assets/a351b085-a452-4fd6-961a-c5546e4d6eaa" />
+
+Create one user
+
+<img width="1055" height="718" alt="image" src="https://github.com/user-attachments/assets/bdbf55b0-4fd4-4e1c-a947-67920db03c49" />
+
+<img width="1973" height="1235" alt="image" src="https://github.com/user-attachments/assets/810c93f4-1d9c-49a8-9a7f-311bacf8feee" />
+
+<img width="784" height="1417" alt="image" src="https://github.com/user-attachments/assets/e6ea11f7-9edf-4ed1-a28a-762722c96c51" />
+
+
+
+
+
+
 
 
 
