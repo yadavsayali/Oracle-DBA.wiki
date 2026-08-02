@@ -50,4 +50,24 @@ Terminal 1:
 
 <img width="1557" height="1050" alt="image" src="https://github.com/user-attachments/assets/db114293-fccc-4bda-ab25-d77e38f57dc4" />
 
+## Value-Based Audit (Trigger-based)
+
+<img width="1509" height="1205" alt="image" src="https://github.com/user-attachments/assets/d87567c8-ecd1-49ae-b36e-aa2a82ab7dc4" />
+
+## Fine-Grained Audit (FGA);
+
+* Terminal 1:
+
+<img width="1223" height="1175" alt="image" src="https://github.com/user-attachments/assets/497f2d7c-3151-49f5-a90f-bcf54d2f2bc8" />
+
+* Terminal 2;
+
+<img width="769" height="990" alt="image" src="https://github.com/user-attachments/assets/26f9fe15-0bb1-463c-ad6e-138f73db51a2" />
+
+<img width="1566" height="1257" alt="image" src="https://github.com/user-attachments/assets/9bd0ba71-0111-4f9b-aa9d-19724f74e9a9" />
+
+<img width="1575" height="1232" alt="image" src="https://github.com/user-attachments/assets/62e5f2f6-3795-4b59-b22f-ffe2c0237eb9" />
+
+<img width="1738" height="862" alt="image" src="https://github.com/user-attachments/assets/87e5a849-704d-4fc0-90bf-d8269427600b" />
+
 
