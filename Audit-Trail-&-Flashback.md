@@ -71,3 +71,28 @@ Terminal 1:
 <img width="1738" height="862" alt="image" src="https://github.com/user-attachments/assets/87e5a849-704d-4fc0-90bf-d8269427600b" />
 
 
+## FlashBack:
+
+Flashback is an Oracle feature that allows you to view or recover old data without restoring a backup. It helps recover from accidental changes like DELETE, UPDATE, DROP, or TRUNCATE.
+
+In simple words:
+
+Flashback is a recovery feature that lets you go back to a previous point in time and recover lost or modified data.
+
+Uses of Flashback::: 
+
+Recover accidentally deleted rows.
+
+Undo incorrect UPDATE operations.
+
+Recover dropped tables.
+
+Compare old and current data.
+
+Recover the entire database to an earlier time.
+
+Investigate who changed data and when.
+
+Reduce dependency on RMAN backups for logical errors.
+
+
