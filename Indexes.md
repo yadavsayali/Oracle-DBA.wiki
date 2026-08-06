@@ -28,7 +28,7 @@ Slower INSERT, UPDATE, and DELETE operations because Oracle must update both the
 
 Too many indexes can reduce DML performance.
 
-##  Types of Indexes 
+## Types of Indexes 
 
 1. B-Tree Index (Default Index) ⭐ Most Important. (High-cardinality columns, OLTP systems)
 
